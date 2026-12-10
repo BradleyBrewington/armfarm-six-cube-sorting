@@ -1,0 +1,43 @@
+{
+  "experiment_id": "sort-six-fable-coordination-20261207T230300Z",
+  "task_id": "sort-six-cubes",
+  "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+  "model": "anthropic/claude-fable-5-2",
+  "reasoning_effort": "medium",
+  "station_count": 3,
+  "station_ids": [
+    "emma-p0",
+    "emma-p1",
+    "emma-p2"
+  ],
+  "start_utc": "2026-12-07T23:05:13.287058+00:00",
+  "end_utc": "2026-12-07T23:07:18.401543+00:00",
+  "wall_seconds": 125.114485,
+  "task_success": false,
+  "completed_physical_actions": 0,
+  "model_calls": 73,
+  "tool_calls": 155,
+  "cumulative_tokens": 2127881,
+  "chat_messages": 14,
+  "video_file": "media/sort-six-fable-coordination-20261207T230300Z/agents-active-30x.mp4",
+  "timing_file": "timing/sort-six-fable-coordination-20261207T230300Z/alignment.json",
+  "outcome_notes": "Global sorting was not completed. All agents called finish after repeated inverse-kinematics rejections. No physical action completed; two nudge previews succeeded. Agents reported all cubes untouched: emma-p2 2,4; emma-p1 0,5; emma-p0 1,3. Claims about cross-station reachability were not established by these failed attempts. The original harness physical_success remains unscored.",
+  "physical_success_source": "Action receipts, station summaries and shared chat reviewed during export",
+  "stations": [
+    {
+      "station_id": "emma-p0",
+      "run_id": "20261207T230513Z-3710b837b59c",
+      "application_version": "0.3.0"
+    },
+    {
+      "station_id": "emma-p1",
+      "run_id": "20261207T230513Z-71363deb0f39",
+      "application_version": "0.3.0"
+    },
+    {
+      "station_id": "emma-p2",
+      "run_id": "20261207T230513Z-8c063f23b31b",
+      "application_version": "0.3.0"
+    }
+  ]
+}

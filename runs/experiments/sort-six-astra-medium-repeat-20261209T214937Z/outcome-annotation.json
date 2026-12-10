@@ -1,0 +1,21 @@
+{
+  "experiment_id": "sort-six-astra-medium-repeat-20261209T214937Z",
+  "task_success": true,
+  "reviewer": "assistant",
+  "evidence": "Final recorded overhead images reviewed: P0 at 22:15:05.993668 UTC shows cube 5 with cube 4 further left on the neighboring table; P1 at 22:15:17.533593 UTC shows 3 then 4 with cube 2 further left; P2 at 22:14:19.139064 UTC shows released cubes 0,1,2. Canonical shared chat and terminal station summaries independently corroborate the global order.",
+  "final_boards": {
+    "emma-p2": [
+      0,
+      1,
+      2
+    ],
+    "emma-p1": [
+      3,
+      4
+    ],
+    "emma-p0": [
+      5
+    ]
+  },
+  "limits": "Separate visual evidence review; original automated harness physical_success remains unscored. Per-station success labels reflect participation in the shared experiment."
+}

@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 -B /opt/armfarm-control-view/arm_control.py "$@"

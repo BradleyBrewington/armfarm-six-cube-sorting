@@ -1,0 +1,21 @@
+{
+  "experiment_id": "sort-six-astra-medium-repeat-20261209T195611Z",
+  "task_success": true,
+  "reviewer": "assistant",
+  "evidence": "Final recorded overhead images from P0 at 20:20:39 UTC, P1 at 20:26:48 UTC, and P2 at 20:27:17 UTC on December 9 visibly show the final ascending order, corroborated by canonical shared chat and station summaries",
+  "final_boards": {
+    "emma-p2": [
+      0,
+      1,
+      2
+    ],
+    "emma-p1": [
+      3,
+      4
+    ],
+    "emma-p0": [
+      5
+    ]
+  },
+  "limits": "Separate visual evidence review; original automated harness physical_success remains unscored."
+}

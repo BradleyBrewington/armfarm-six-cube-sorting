@@ -1,0 +1,43 @@
+{
+  "experiment_id": "sort-six-fable-coordination-20261207T221231Z",
+  "task_id": "sort-six-cubes",
+  "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+  "model": "anthropic/claude-fable-5-2",
+  "reasoning_effort": "medium",
+  "station_count": 3,
+  "station_ids": [
+    "emma-p0",
+    "emma-p1",
+    "emma-p2"
+  ],
+  "start_utc": "2026-12-07T22:14:57.914373+00:00",
+  "end_utc": "2026-12-07T22:24:41.507384+00:00",
+  "wall_seconds": 583.593011,
+  "task_success": false,
+  "completed_physical_actions": 50,
+  "model_calls": 160,
+  "tool_calls": 320,
+  "cumulative_tokens": 7671788,
+  "chat_messages": 16,
+  "video_file": "media/sort-six-fable-coordination-20261207T221231Z/agents-active-30x.mp4",
+  "timing_file": "timing/sort-six-fable-coordination-20261207T221231Z/alignment.json",
+  "outcome_notes": "Global sorting was not completed. Agents assumed cross-station transfers were unavailable and chose an overlaid six-slot convention. Final boards remained emma-p2: 2,4; emma-p1: 0,5; emma-p0: 1,3. Four cubes were repositioned within their original boards. Final images and logs support this failure annotation; original harness physical_success remains unscored.",
+  "physical_success_source": "Final images, action receipts and shared chat reviewed during export",
+  "stations": [
+    {
+      "station_id": "emma-p0",
+      "run_id": "20261207T221458Z-0a555f0bbd7c",
+      "application_version": "0.3.0"
+    },
+    {
+      "station_id": "emma-p1",
+      "run_id": "20261207T221458Z-c0f4f76af96e",
+      "application_version": "0.3.0"
+    },
+    {
+      "station_id": "emma-p2",
+      "run_id": "20261207T221457Z-4b94a35e5143",
+      "application_version": "0.3.0"
+    }
+  ]
+}

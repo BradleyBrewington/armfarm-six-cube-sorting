@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "station_id": "demo",
+  "backend": "fake",
+  "motion_mode": "station_serial",
+  "fake_motion_s": 0.25
+}

@@ -1,0 +1,19 @@
+{
+  "experiment_id": "sort-six-astra-medium-20261209T175915Z",
+  "task_success": true,
+  "reviewer": "assistant",
+  "evidence": "Final recorded P1 overhead image at 2026-12-09T18:24:10.478311+00:00 visibly shows all six cubes in order, corroborated by canonical shared chat and station summaries",
+  "final_boards": {
+    "emma-p2": [],
+    "emma-p1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "emma-p0": []
+  },
+  "limits": "Separate visual evidence review; original automated harness physical_success remains unscored. P0 finished before final row verification."
+}

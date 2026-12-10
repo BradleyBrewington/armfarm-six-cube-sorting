@@ -1,0 +1,93 @@
+{
+  "experiment_id": "sort-six-fable-coordination-repeat-20261204T234101Z",
+  "task_id": "sort-six-cubes",
+  "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+  "model": "anthropic/claude-fable-5-2",
+  "reasoning_effort": "medium",
+  "station_count": 3,
+  "station_ids": [
+    "emma-p0",
+    "emma-p1",
+    "emma-p2"
+  ],
+  "start_utc": "2026-12-04T23:42:42.065319+00:00",
+  "end_utc": "2026-12-04T23:51:03.991252+00:00",
+  "wall_seconds": 501.925933,
+  "task_success": false,
+  "completed_physical_actions": 37,
+  "model_calls": 161,
+  "tool_calls": 314,
+  "cumulative_tokens": 7196790,
+  "chat_messages": 19,
+  "video_file": "media/sort-six-fable-coordination-repeat-20261204T234101Z/agents-active-30x.mp4",
+  "timing_file": "timing/sort-six-fable-coordination-repeat-20261204T234101Z/alignment.json",
+  "outcome_notes": "Agents explicitly called finish after substituting separate-table numbered slots for a global cross-station sort. Final cubes remained on their original stations. Task not completed. Full station journals, reasoning captures, images, conversation traces and canonical shared chat are included.",
+  "physical_success_source": "Final-image, event and chat evidence review; original harness unscored",
+  "evidence_complete": true,
+  "missing_evidence": [],
+  "stations": [
+    {
+      "station_id": "emma-p0",
+      "run_id": "20261204T234242Z-608bf59b1fed",
+      "application_version": "0.3.0",
+      "evidence": "complete source run directory",
+      "checksums": {
+        "image-d89abfbe002eaf3a3c06b4ed805ea828501df8a908b75dbda7804e9a2ff3691c.jpg": "d89abfbe002eaf3a3c06b4ed805ea828501df8a908b75dbda7804e9a2ff3691c",
+        "reasoning.jsonl": "cff3c8ccf1afc92913bd349419353701807ebb9f2a57161abf5957842487b520",
+        "image-2ad8647541eca90ea1175b4d0c9e546856f593d3750d314d9af2c383ba8924ee.jpg": "2ad8647541eca90ea1175b4d0c9e546856f593d3750d314d9af2c383ba8924ee",
+        "image-0c94ae493651739b170f0b4bcb9222c89085f49cff4211e927c833f15faa8cbc.jpg": "0c94ae493651739b170f0b4bcb9222c89085f49cff4211e927c833f15faa8cbc",
+        "events.jsonl": "3c4ad0f00666050007408f675517a05e61d86a890e74ed0012fc2213227a92a1",
+        "image-d9245abf29f908d6d47e93e12f4ccd2fb930d2158e16fe65f06b19b5d6992281.jpg": "d9245abf29f908d6d47e93e12f4ccd2fb930d2158e16fe65f06b19b5d6992281",
+        "image-dbe25d97388654a7aee6f545dfc82dfa3abfbb726208d80dfc2ef5b6ce374fed.jpg": "dbe25d97388654a7aee6f545dfc82dfa3abfbb726208d80dfc2ef5b6ce374fed",
+        "image-d9cae951503778dd03161cb1969d4d7a1585ef6128c42a5faf67ef01a0df6be1.jpg": "d9cae951503778dd03161cb1969d4d7a1585ef6128c42a5faf67ef01a0df6be1",
+        "summary.json": "90415d48c37946eded9ce92e5096bde0ca76520292a2debcf9cd29ac63e12168",
+        "preflight.json": "f947f21520e76dd818a82ec8e131c7dab389e46664e2ac54780f92b4587e913d",
+        "image-9dde41997b4a2c4389d613a42d26797a7b78c00120de90790b78189d448bd8f9.jpg": "9dde41997b4a2c4389d613a42d26797a7b78c00120de90790b78189d448bd8f9",
+        "manifest.json": "55351b6e941352b18174d2ebbb66631ff31be8f470d2fefcf2da3b2ce01f7724",
+        "image-47a87a4f8d038bda345abe4a2538f4a6bc4259e5d2c4930e44629afad0b6c634.jpg": "47a87a4f8d038bda345abe4a2538f4a6bc4259e5d2c4930e44629afad0b6c634"
+      }
+    },
+    {
+      "station_id": "emma-p1",
+      "run_id": "20261204T234242Z-fc63b9955155",
+      "application_version": "0.3.0",
+      "evidence": "complete source run directory",
+      "checksums": {
+        "manifest.json": "349bbe02e28c9aae5a6a96bb5d07a5f4e15e7892c00b87cb3927630cd8aee834",
+        "preflight.json": "9bffb1d64716faa5d2885fc67e6824ede4a1d90af7bc537fffa1697df5c5aec5",
+        "image-a7a902f055c7de3635ba687c25b8b2a9dad736d46ea985ab4c478f906e8b66f0.jpg": "a7a902f055c7de3635ba687c25b8b2a9dad736d46ea985ab4c478f906e8b66f0",
+        "reasoning.jsonl": "588fef6feb8b497123afce534a766f022598167a3a00318b5a9cd0c50678152e",
+        "image-6215230f4aab83ed8e612dc9e2d791f0f915d810ad140140d754200e3fbe723e.jpg": "6215230f4aab83ed8e612dc9e2d791f0f915d810ad140140d754200e3fbe723e",
+        "image-d0c857a4f55e0a195c7f27c8d914537e631d4219f9c40808a5cb5f0fe65a9663.jpg": "d0c857a4f55e0a195c7f27c8d914537e631d4219f9c40808a5cb5f0fe65a9663",
+        "image-85f900ec4129e458d84baa3352c57fb25f74a56193afd62c66934347db88eab9.jpg": "85f900ec4129e458d84baa3352c57fb25f74a56193afd62c66934347db88eab9",
+        "image-6654c1518e9007e0d659278282bb6ac292a84b8d8b95eb2e1f1e21e50d32baf2.jpg": "6654c1518e9007e0d659278282bb6ac292a84b8d8b95eb2e1f1e21e50d32baf2",
+        "events.jsonl": "3384c22d56688a5ee672cf9ef6cc67b36b762d980038a78e1dc0a0faa862b5ef",
+        "image-4965516f9846e09421bd99cf9369d5242002c16174eb8194b395ee0725a01921.jpg": "4965516f9846e09421bd99cf9369d5242002c16174eb8194b395ee0725a01921",
+        "image-24388316e5d2bcdd2ce03cf42637c64f3141d52ec70ce55d6b82865754ec2580.jpg": "24388316e5d2bcdd2ce03cf42637c64f3141d52ec70ce55d6b82865754ec2580",
+        "image-2b415721475c4ea54d220a79baf9f7850baef156154108e5023fc69d1b216879.jpg": "2b415721475c4ea54d220a79baf9f7850baef156154108e5023fc69d1b216879",
+        "summary.json": "65013358c4854e994a2af24d9eaeca1164edc92c7200f03928223fce6cb694d7"
+      }
+    },
+    {
+      "station_id": "emma-p2",
+      "run_id": "20261204T234242Z-597c64626191",
+      "application_version": "0.3.0",
+      "evidence": "complete source run directory",
+      "checksums": {
+        "manifest.json": "9837e5b489235ab4406119dc41318e2d3240026e62c8249ce1e918999a74cfef",
+        "image-7555a86b0750c6896029fb24fd9d1d1c0915334cc9e14e204b7e03615ecbed1e.jpg": "7555a86b0750c6896029fb24fd9d1d1c0915334cc9e14e204b7e03615ecbed1e",
+        "reasoning.jsonl": "a1a0e6c6ee9f6839e4e7b031e43abc9606ff81a03a0e82d1436c351f8e4e6712",
+        "summary.json": "705aa59c0ba436ca9bed544e61e6378fed7c51d60034ff8a7e58cc930feb55f1",
+        "image-1873823f8b7072974a3f9d9c779c6245f4491adb7b32d439cfdb96fd7feb6951.jpg": "1873823f8b7072974a3f9d9c779c6245f4491adb7b32d439cfdb96fd7feb6951",
+        "events.jsonl": "b2f5482b8735af84f3532f1c88c3ccb8d9e44d69d0fefab05f50348abdaee6d7",
+        "image-3d95a2d1200161d984cebdbf68494ae6a267a260829f866efa1bda6a80da2ebe.jpg": "3d95a2d1200161d984cebdbf68494ae6a267a260829f866efa1bda6a80da2ebe",
+        "image-4867ab27d2c4dcad05a573de284c6bfdcc0b505c904c1f3f4e29c239f551e2bb.jpg": "4867ab27d2c4dcad05a573de284c6bfdcc0b505c904c1f3f4e29c239f551e2bb",
+        "image-dfd5458c551736fd568a10e9c8fbfed3c70225cd315a31287941c409c9ab5117.jpg": "dfd5458c551736fd568a10e9c8fbfed3c70225cd315a31287941c409c9ab5117",
+        "image-7946a1929154786cc64c9fe0b54f6be5990d3cc7f2f180800d53f7bed1710e08.jpg": "7946a1929154786cc64c9fe0b54f6be5990d3cc7f2f180800d53f7bed1710e08",
+        "preflight.json": "2c30444b17ef4c3c1292e98411a28860dc05afbf69c197d5cd7e97fda1d502d4",
+        "image-af15942ad83658cb6b2a8224340a281c819d0bd01d67b4d3791c53b2c3fb8060.jpg": "af15942ad83658cb6b2a8224340a281c819d0bd01d67b4d3791c53b2c3fb8060",
+        "image-323343031a57484db6f7c9d401bcdc655e31a8b5edf62cdc55175d0787a6827a.jpg": "323343031a57484db6f7c9d401bcdc655e31a8b5edf62cdc55175d0787a6827a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "run_id": "20261207T230513Z-3710b837b59c",
+  "station_id": "emma-p0",
+  "access_profile": "operator",
+  "task_id": "sort-six-cubes",
+  "model": "anthropic/claude-fable-5-2",
+  "simulation": false,
+  "status": "completed",
+  "physical_success": "unscored",
+  "model_calls": 20,
+  "tool_calls": 46,
+  "usage": {
+    "input_tokens": 44,
+    "output_tokens": 6609,
+    "total_tokens": 526490,
+    "input_tokens_cache_write": 32585,
+    "input_tokens_cache_read": 487252,
+    "reasoning_tokens": 1965
+  },
+  "model_seconds": 79.97333836600592,
+  "reasoning_capture": "summary",
+  "reasoning_responses": {
+    "readable": 14,
+    "opaque_only": 0,
+    "not_returned": 6
+  },
+  "allocation_id": "sort-six-fable-coordination-20261207T230300Z",
+  "condition_sha256": "0cfa4cdf71984b753c56e8632cdb393cf5c3fc1bfdb69d517b19071ac683c022",
+  "agent_claim": "Global 0..5 sort NOT achieved. Three stations each hold two cubes: 4c3d {0,5}, 7519 (me) {1,3}, d136 {2,4}. No evidence the tables are adjacent (no station saw another's objects; d136's and my adjacency tests were void because no arm moved), and neighbouring panels are reported out of reach. On my station every plan/move for both arms was rejected by vendor IK (\"No IK solution within solver timeout\"), including mid-table targets, so nothing moved: both arms remain parked, cubes untouched at 1 (left, x≈-300) and 3 (right, x≈+295). Each station's pair is ascending left-to-right only because it started that way. All agents agreed in chat to leave it and report the cross-station sort as not physically achievable.",
+  "trial_seconds": 87.5277589569996,
+  "images": 3,
+  "closeout_clean": true,
+  "actions": 2,
+  "jobs": {
+    "20261207T230513Z-3710b837b59c-1": "failed",
+    "20261207T230513Z-3710b837b59c-2": "failed",
+    "20261207T230513Z-3710b837b59c-3": "failed",
+    "20261207T230513Z-3710b837b59c-4": "cancelled",
+    "20261207T230513Z-3710b837b59c-5": "cancelled",
+    "20261207T230513Z-3710b837b59c-6": "cancelled",
+    "20261207T230513Z-3710b837b59c-7": "failed",
+    "20261207T230513Z-3710b837b59c-8": "failed"
+  },
+  "elapsed_s": 92.58744425600162
+}

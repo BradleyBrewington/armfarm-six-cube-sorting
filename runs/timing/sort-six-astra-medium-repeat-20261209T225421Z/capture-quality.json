@@ -1,0 +1,34 @@
+{
+  "all_recorded_frames_within_active_interval_included": true,
+  "failed_camera_fetches": [],
+  "receipt_gaps_over_2s": [
+    {
+      "previous_received_utc": "2026-12-09T23:12:01.104794+00:00",
+      "next_received_utc": "2026-12-09T23:12:07.105659+00:00",
+      "seconds": 6.000865
+    },
+    {
+      "previous_received_utc": "2026-12-09T23:12:23.264196+00:00",
+      "next_received_utc": "2026-12-09T23:12:28.329658+00:00",
+      "seconds": 5.065462
+    },
+    {
+      "previous_received_utc": "2026-12-09T23:19:03.436306+00:00",
+      "next_received_utc": "2026-12-09T23:19:08.462108+00:00",
+      "seconds": 5.025802
+    },
+    {
+      "previous_received_utc": "2026-12-09T23:20:46.544929+00:00",
+      "next_received_utc": "2026-12-09T23:20:51.586282+00:00",
+      "seconds": 5.041353
+    },
+    {
+      "previous_received_utc": "2026-12-09T23:21:11.731322+00:00",
+      "next_received_utc": "2026-12-09T23:21:17.022384+00:00",
+      "seconds": 5.291062
+    }
+  ],
+  "nominal_sample_interval_s": 1,
+  "playback_fps": 30,
+  "playback_speed_note": "30 captured frames per video second; actual wall-clock speed varies where capture was delayed. No synthesized replacement frames."
+}

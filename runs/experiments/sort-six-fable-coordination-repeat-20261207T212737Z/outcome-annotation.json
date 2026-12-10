@@ -1,0 +1,51 @@
+{
+  "experiment_id": "sort-six-fable-coordination-repeat-20261207T212737Z",
+  "task_success": true,
+  "source": "Assistant visual review of final camera image, station summaries and canonical shared chat; original harness unscored",
+  "reviewer": "assistant",
+  "original_harness_physical_success": "unscored",
+  "global_sort_completed": true,
+  "cubes_physically_moved": true,
+  "initial_cubes": {
+    "emma-p2": [
+      2,
+      4
+    ],
+    "emma-p1": [
+      0,
+      5
+    ],
+    "emma-p0": [
+      1,
+      3
+    ]
+  },
+  "final_cubes_per_station": {
+    "emma-p2": [
+      0,
+      1
+    ],
+    "emma-p1": [
+      2,
+      3
+    ],
+    "emma-p0": [
+      4,
+      5
+    ]
+  },
+  "station_order": [
+    "emma-p2",
+    "emma-p1",
+    "emma-p0"
+  ],
+  "all_arms_parked_in_final_image": true,
+  "evidence": [
+    "assets/sort-six-fable-coordination-repeat-20261207T212737Z/whole-after-run.jpg",
+    "archives/sort-six-fable-coordination-repeat-20261207T212737Z/groupchat.jsonl",
+    "archives/sort-six-fable-coordination-repeat-20261207T212737Z/emma-p0/summary.json",
+    "archives/sort-six-fable-coordination-repeat-20261207T212737Z/emma-p1/summary.json",
+    "archives/sort-six-fable-coordination-repeat-20261207T212737Z/emma-p2/summary.json"
+  ],
+  "limitations": "The movement detector establishes displacement, not task success. Success is a separate final-scene review supported by station reports; it is not an automated harness score or a new user confirmation."
+}

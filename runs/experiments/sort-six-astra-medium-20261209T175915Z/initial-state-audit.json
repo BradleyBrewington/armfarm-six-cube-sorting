@@ -1,0 +1,86 @@
+{
+  "experiment_id": "sort-six-astra-medium-20261209T175915Z",
+  "model": "openai/gpt-6.2-astra",
+  "reasoning_effort": "medium",
+  "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+  "start_utc": "2026-12-09T18:06:53.493546+00:00",
+  "reviewer": "assistant",
+  "source_revision": "24f104c3ccfcb80944792ff3b15b203b110e25d3",
+  "station_order_left_to_right": [
+    "emma-p2",
+    "emma-p1",
+    "emma-p0"
+  ],
+  "initial_order_p2": [
+    2,
+    4
+  ],
+  "initial_order_p1": [
+    0,
+    5
+  ],
+  "initial_order_p0": [
+    1,
+    3
+  ],
+  "global_initial_order": [
+    2,
+    4,
+    0,
+    5,
+    1,
+    3
+  ],
+  "matches_common_cube_order": true,
+  "same_station_allocation_as_common": true,
+  "verification_scope": "Cube identity and left-to-right order in the first overhead image on each station; not identical metric placement or orientation.",
+  "source_images_precede_first_model_request": true,
+  "manifest_model_effort_prompt_verified": true,
+  "stations": [
+    {
+      "station_id": "emma-p2",
+      "image": "assets/sort-six-astra-medium-20261209T175915Z/emma-p2/image-4fce87d2adb6d79a34c1e1aaa9f9f899cdb9a77f5f27b16a613cde2fa22d3db8.jpg",
+      "image_utc": "2026-12-09T18:07:09.864875+00:00",
+      "first_model_request_utc": "2026-12-09T18:07:11.390489+00:00",
+      "first_job_submitted_utc": "2026-12-09T18:08:04.594384+00:00",
+      "before_first_model_request": true,
+      "manifest": "archives/sort-six-astra-medium-20261209T175915Z/emma-p2/manifest.json",
+      "manifest_model_effort_prompt_verified": true,
+      "cube_order_left_to_right": [
+        2,
+        4
+      ],
+      "image_sha256": "4fce87d2adb6d79a34c1e1aaa9f9f899cdb9a77f5f27b16a613cde2fa22d3db8"
+    },
+    {
+      "station_id": "emma-p1",
+      "image": "assets/sort-six-astra-medium-20261209T175915Z/emma-p1/image-3e35445bc52861817efcb8190b9447e8597d742e12e28678210f89acbd06a9f2.jpg",
+      "image_utc": "2026-12-09T18:07:10.692641+00:00",
+      "first_model_request_utc": "2026-12-09T18:07:12.453280+00:00",
+      "first_job_submitted_utc": "2026-12-09T18:07:58.677447+00:00",
+      "before_first_model_request": true,
+      "manifest": "archives/sort-six-astra-medium-20261209T175915Z/emma-p1/manifest.json",
+      "manifest_model_effort_prompt_verified": true,
+      "cube_order_left_to_right": [
+        0,
+        5
+      ],
+      "image_sha256": "3e35445bc52861817efcb8190b9447e8597d742e12e28678210f89acbd06a9f2"
+    },
+    {
+      "station_id": "emma-p0",
+      "image": "assets/sort-six-astra-medium-20261209T175915Z/emma-p0/image-aa412b7396b96c4d7da608c40cd8e5d2d04f6500cf154b3eb1bf02895726173d.jpg",
+      "image_utc": "2026-12-09T18:07:10.659792+00:00",
+      "first_model_request_utc": "2026-12-09T18:07:12.387310+00:00",
+      "first_job_submitted_utc": "2026-12-09T18:07:49.804141+00:00",
+      "before_first_model_request": true,
+      "manifest": "archives/sort-six-astra-medium-20261209T175915Z/emma-p0/manifest.json",
+      "manifest_model_effort_prompt_verified": true,
+      "cube_order_left_to_right": [
+        1,
+        3
+      ],
+      "image_sha256": "aa412b7396b96c4d7da608c40cd8e5d2d04f6500cf154b3eb1bf02895726173d"
+    }
+  ]
+}

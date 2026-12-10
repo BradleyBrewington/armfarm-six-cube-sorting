@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "station_id": "emma-p2",
+  "backend": "operator",
+  "motion_mode": "station_serial",
+  "external_watchdog_confirmed": false,
+  "endpoints": {
+    "left": {
+      "transport": "operator_local",
+      "operator_settings": "/home/rbalakit/armfarm/stations/emma-p2-left/settings.json",
+      "operator_client_dir": "/home/rbalakit/armfarm/stations/emma-p2-left/workspace/tools"
+    },
+    "right": {
+      "transport": "operator_local",
+      "operator_settings": "/home/rbalakit/armfarm/stations/emma-p2-right/settings.json",
+      "operator_client_dir": "/home/rbalakit/armfarm/stations/emma-p2-right/workspace/tools"
+    }
+  }
+}

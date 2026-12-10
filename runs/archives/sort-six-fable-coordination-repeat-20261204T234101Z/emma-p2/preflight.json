@@ -1,0 +1,834 @@
+{
+  "station_id": "emma-p2",
+  "motion_mode": "station_serial",
+  "access_profile": "operator",
+  "simulation": false,
+  "arms": {
+    "left": {
+      "capabilities": {
+        "operations": [
+          "capabilities",
+          "observe",
+          "enable",
+          "plan",
+          "move",
+          "nudge_plan",
+          "nudge_move",
+          "gripper",
+          "park",
+          "unpack",
+          "disable",
+          "stop",
+          "reset_broker",
+          "super_reset",
+          "turn_start",
+          "turn_end",
+          "telemetry",
+          "camera_frame",
+          "project_pixel"
+        ],
+        "rental_prepare_protocol": 1,
+        "rental_renewal_protocol": 1,
+        "rental_prepare_available": true,
+        "rental_prepare_blocked": null,
+        "modes": [
+          "independent"
+        ],
+        "cooperative": "placeholder",
+        "scheduling": "independent enabled sessions; one motion operation at a time",
+        "orientations": [
+          "downward",
+          "tilted",
+          "maintain"
+        ],
+        "maintain_orientation_protocol": 1,
+        "tilted_orientation_protocol": 1,
+        "short_translation_protocol": 1,
+        "motion_envelopes": [
+          "short_translation"
+        ],
+        "position_frame": "wood",
+        "position_units": "mm",
+        "gripper_units": "normalized_opening",
+        "explicit_operator_enable": true,
+        "protocol_version": 1,
+        "adapter_source_sha256": {
+          "metal_armfarm_bridge.py": "fd4c9ffdba8a565d658911fc85243713718b605a926322e0b2c3ef82ce8fdaec",
+          "metal_armfarm_worker.py": "f8731fb399bbdada9c91c7bd21e03346f39046b424a15d787a8c33c93ff650fd",
+          "metal_peer_state.py": "7f57ebe7c4dfc7f068faff1d9e6b87a7685168adcb0d33c40d10d5b8716cdf63",
+          "metal_motion_guard.py": "5fe7c88bca71e189e394feff41446adf5ee10a90a6f4201821229c9521865aef",
+          "metal_gripper_pair.py": "2c60f53e00ea38267ebd913d985953fa38ead9f4e72d77f60481efddcfa08784",
+          "metal_pair_barrier.py": "9c965092ce063ffab03e871a3fe56f41e31dca68c0a1933594abd398ef005e53",
+          "metal_pair_coordinator.py": "cba68faa0d997fb81695f8be683257dad135d703056f47e958421e96a2957d8b",
+          "metal_pair_payload.py": "cbd7fafb5066518287ef4a018fda6f37f1a58a91cddb7120513b0c68ee0ddd4e",
+          "metal_peer_scene.py": "77b9bb8b40d836c80debb0413f0096c4e1f814fcf942d3eecabc211f22a6980d",
+          "metal_station_arm.py": "98acf79eb5d850bce333b932570b278c76978b941983bb4a3a2ebfd4caad7761",
+          "emma_joint_profile.py": "212ba3487f30e195ab9734ad9bc9e0fa69a3e4c5260033e87ca8ebb7e216c6d7",
+          "metal_rental.py": "4d8b107d25c0c0066d9958be675d2f71067a74410ba35027470b8a8ced619475",
+          "metal_rental_reads.py": "5f29d711d2827eda5e602c344be1c2bd1c0d8b0997522e58ec16f9c25c8a00ce",
+          "metal_rental_prepare.py": "1e98bced0fa072038ae9a4759a39850b362368b1e236fd592ec30ee59d0aa0a0",
+          "metal_projection.py": "37beaa204357fe3f6a38eec658a2a71e6a4a942368b97f5cc2271dcfbc33d8f1",
+          "metal_kinematic_model.py": "9c84c86dd4d650ac795be48c112bd48df27c56644a2cb19b1abef376f2e61cd1",
+          "metal_move_group.launch.py": "c1181c4adceec6a5abf68831302997fd436b9853769f37faa3f258961ea9796b",
+          "metal_session_recording.py": "b020f7d63b554ab29fce7c9f205d16b23f34153616cef9d5bab48b1389445bbe",
+          "metal_evidence.py": "0db0da1fd8c393754e0cb9e565c81de3c991150da153a5602093bd6aade29d31",
+          "metal_motion_trace.py": "346af7252d2b6a7004fe98a1902c3d93b74e012bbc49f9d69f688b57ab9698cf",
+          "metal_startup_policy.py": "fbddb51424b40e659217ef74fd74d00c759c7bc8e6c4b92895620b2bc9671845",
+          "metal_ownership.py": "8e7feca45e3892e2318bfeb6cc0d92bf3216e2dda6903ee223118448411c3a87",
+          "metal_operator_access.py": "b0045238bb4947b170242909220f59a6061ab1e38ee2cef80e9e2072d0cd74b7",
+          "run-metal-armfarm-worker.sh": "f64fcfc89e056f702352c956f64be103c0c2364451e9a3191738edd147fde023",
+          "../shared-joint-profile.json": "3d65b918e4a8775b59908250f8ae8bef70cd5d1f2f88cc1a778b065928c6c701",
+          "../left-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../right-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../camera-wood-frame-provisional.json": "88ad695c81add82065e2b27b471c5e61489ef014529f45e037a6905e275ac120",
+          "../right-camera-wood-frame-provisional.json": "a39162a34086d3b08c54b117a542d5c9e9797ec26656de0a502ef193dc42b4a4",
+          "../metal_sdk/lib/x64/libmetal_sdk_x64.so": "73bd7b34187e893d144a2fbabcfc9d12ec0b6e5850b1ee19163565ef9bc1d8d4"
+        },
+        "strict_feedback_protocol": 1,
+        "read_api_protocol": 1,
+        "pixel_projection_protocol": 1,
+        "telemetry_views": [
+          "simple",
+          "full"
+        ],
+        "cameras": [
+          {
+            "id": "overhead",
+            "format": "image/jpeg",
+            "timestamp_basis": "HTTP request/receipt; exposure unavailable"
+          },
+          {
+            "id": "wrist_left",
+            "format": "image/jpeg",
+            "timestamp_basis": "HTTP request/receipt; exposure unavailable"
+          }
+        ],
+        "state_definitions": {
+          "session_state": "Session lifecycle; parked replaces the legacy fold state.",
+          "parked": "Boolean: session confirms the folded parking pose. False means no current parked confirmation. This is not a motor-enable flag or a fresh geometric measurement.",
+          "actions": "park folds into the parking pose; unpack follows the commissioned departure corridor from a confirmed parked start; a guarded move also unfolds as needed. Enabling at the supported pose also confirms parked. Parking retains motor torque.",
+          "recovery_required": "Legacy current-arm interrupted-session recovery flag. False is not a general motion-ready verdict; live session faults and peer recovery can still block motion. See recovery_assessment."
+        },
+        "recovery_required": false,
+        "clean_startup_policy": {
+          "reset_required": false,
+          "reason": "clean"
+        },
+        "warnings": [],
+        "session_state": "parked",
+        "parked": true,
+        "ownership": {
+          "station": "emma-p2",
+          "mode": "dual",
+          "generation": 2
+        },
+        "rental_profile": {
+          "protocol_version": 1,
+          "profile_generation": 2,
+          "boot_id": "ab3fb9ea-8ac1-42eb-8701-9d2f661962cf",
+          "arms": [
+            "left",
+            "right"
+          ],
+          "blocked_arms": []
+        },
+        "recovery_assessment": {
+          "scope": "Current-arm session flags only; peer readiness is not assessed by this query.",
+          "interrupted_session_recovery_required": false,
+          "current_arm_session_state": "parked",
+          "peer_recovery_required": null,
+          "motion_readiness_verified": false,
+          "definition": "recovery_required=false does not rule out a live session fault or a peer fault. A guarded preview can still reject with peer_recovery_required. Inspect the actual rejection and fresh feedback; do not reset, resume or retry automatically."
+        },
+        "target_reference": {
+          "name": "finger_tip_midpoint",
+          "definition": "Shared URDF midpoint between finger-tip ends, not the centre of the jaw body.",
+          "configuration_key": "left_link6_T_jaw_midpoint_translation_m",
+          "verification_scope": "Model reference; not independent physical calibration or clearance verification."
+        },
+        "motor_status_definitions": {
+          "0": "Motor disabled: torque/control off.",
+          "1": "Motor enabled: torque/control on. This is not parked, reached, or task success.",
+          "other": "Inspect motor faults. A missing or stale status is not proof of disabled motors."
+        },
+        "client_expansions": {
+          "rotate-plan": "Preview a gripper-relative rotation using a sampled pose and existing guarded planning; no commanded motion.",
+          "rotate": "Preview then execute the resolved absolute pose through existing guarded move. No motor enable or pause resume.",
+          "rotation_axes": [
+            "yaw-left",
+            "yaw-right",
+            "pitch-up",
+            "pitch-down",
+            "roll-positive",
+            "roll-negative"
+          ],
+          "rotation_degrees": "(0,90]",
+          "rotation_reference": "Measured link6: +X forward, +Y right, +Z tool-up. yaw-left turns forward toward -Y; pitch-up toward +Z; positive roll is right-hand about +X. Tool-up is not world-up.",
+          "rotation_pivot": "Model finger-tip midpoint stays at the sampled wood XYZ target; the path may translate and sweeps the gripper."
+        },
+        "contract_reference": "python3 tools/arm_client.py contract --contract-operation NAME"
+      },
+      "provenance": {
+        "telemetry_available": false
+      },
+      "observation": {
+        "arm": "left",
+        "state": "parked",
+        "source": "native_motor_feedback",
+        "sample_unix_time_second": 1796427762.2873366,
+        "age_seconds": 0.04134249687194824,
+        "fresh": true,
+        "recording_path": "/home/rbalakit/metal-recordings/20261204T234059Z-4e61be96.sqlite3",
+        "recording_session_id": "20261204T234059Z-4e61be96",
+        "worker_pid": 3193638,
+        "worker_starttime": "8806455",
+        "os_boot_id": "ab3fb9ea-8ac1-42eb-8701-9d2f661962cf",
+        "adapter_source_sha256": {
+          "metal_armfarm_bridge.py": "fd4c9ffdba8a565d658911fc85243713718b605a926322e0b2c3ef82ce8fdaec",
+          "metal_armfarm_worker.py": "f8731fb399bbdada9c91c7bd21e03346f39046b424a15d787a8c33c93ff650fd",
+          "metal_peer_state.py": "7f57ebe7c4dfc7f068faff1d9e6b87a7685168adcb0d33c40d10d5b8716cdf63",
+          "metal_motion_guard.py": "5fe7c88bca71e189e394feff41446adf5ee10a90a6f4201821229c9521865aef",
+          "metal_gripper_pair.py": "2c60f53e00ea38267ebd913d985953fa38ead9f4e72d77f60481efddcfa08784",
+          "metal_pair_barrier.py": "9c965092ce063ffab03e871a3fe56f41e31dca68c0a1933594abd398ef005e53",
+          "metal_pair_coordinator.py": "cba68faa0d997fb81695f8be683257dad135d703056f47e958421e96a2957d8b",
+          "metal_pair_payload.py": "cbd7fafb5066518287ef4a018fda6f37f1a58a91cddb7120513b0c68ee0ddd4e",
+          "metal_peer_scene.py": "77b9bb8b40d836c80debb0413f0096c4e1f814fcf942d3eecabc211f22a6980d",
+          "metal_station_arm.py": "98acf79eb5d850bce333b932570b278c76978b941983bb4a3a2ebfd4caad7761",
+          "emma_joint_profile.py": "212ba3487f30e195ab9734ad9bc9e0fa69a3e4c5260033e87ca8ebb7e216c6d7",
+          "metal_rental.py": "4d8b107d25c0c0066d9958be675d2f71067a74410ba35027470b8a8ced619475",
+          "metal_rental_reads.py": "5f29d711d2827eda5e602c344be1c2bd1c0d8b0997522e58ec16f9c25c8a00ce",
+          "metal_rental_prepare.py": "1e98bced0fa072038ae9a4759a39850b362368b1e236fd592ec30ee59d0aa0a0",
+          "metal_projection.py": "37beaa204357fe3f6a38eec658a2a71e6a4a942368b97f5cc2271dcfbc33d8f1",
+          "metal_kinematic_model.py": "9c84c86dd4d650ac795be48c112bd48df27c56644a2cb19b1abef376f2e61cd1",
+          "metal_move_group.launch.py": "c1181c4adceec6a5abf68831302997fd436b9853769f37faa3f258961ea9796b",
+          "metal_session_recording.py": "b020f7d63b554ab29fce7c9f205d16b23f34153616cef9d5bab48b1389445bbe",
+          "metal_evidence.py": "0db0da1fd8c393754e0cb9e565c81de3c991150da153a5602093bd6aade29d31",
+          "metal_motion_trace.py": "346af7252d2b6a7004fe98a1902c3d93b74e012bbc49f9d69f688b57ab9698cf",
+          "metal_startup_policy.py": "fbddb51424b40e659217ef74fd74d00c759c7bc8e6c4b92895620b2bc9671845",
+          "metal_ownership.py": "8e7feca45e3892e2318bfeb6cc0d92bf3216e2dda6903ee223118448411c3a87",
+          "metal_operator_access.py": "b0045238bb4947b170242909220f59a6061ab1e38ee2cef80e9e2072d0cd74b7",
+          "run-metal-armfarm-worker.sh": "f64fcfc89e056f702352c956f64be103c0c2364451e9a3191738edd147fde023",
+          "../shared-joint-profile.json": "3d65b918e4a8775b59908250f8ae8bef70cd5d1f2f88cc1a778b065928c6c701",
+          "../left-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../right-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../camera-wood-frame-provisional.json": "88ad695c81add82065e2b27b471c5e61489ef014529f45e037a6905e275ac120",
+          "../right-camera-wood-frame-provisional.json": "a39162a34086d3b08c54b117a542d5c9e9797ec26656de0a502ef193dc42b4a4",
+          "../metal_sdk/lib/x64/libmetal_sdk_x64.so": "73bd7b34187e893d144a2fbabcfc9d12ec0b6e5850b1ee19163565ef9bc1d8d4"
+        },
+        "source_revision": "6be2e26bf0ebfeaf157e4c981c070ce06898d225",
+        "sdk_header_sha256": "bfa64cef4f138852b4bf76af32c0fc4f78dbed8b06dbf422c628a0c9c2b70674",
+        "feedback_source_sha256": {
+          "decoder": "2436804c3097b8cea3030f0cb1562cc447e72601b5e848347a4d923ed392b778",
+          "sdk_header": "bfa64cef4f138852b4bf76af32c0fc4f78dbed8b06dbf422c628a0c9c2b70674"
+        },
+        "motors": [
+          {
+            "id": 1,
+            "name": "J1",
+            "connected": true,
+            "position_rad": -0.0018207064927138106,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": -0.013896743328217947,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 22.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.04013872146606445,
+            "received_unix_time_second": 1796427762.2885432,
+            "raw_reply_hex": "117ff67ff7fc1716",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 2,
+            "name": "J2",
+            "connected": true,
+            "position_rad": -0.0031622796978713554,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": -0.6723059321253408,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.03966712951660156,
+            "received_unix_time_second": 1796427762.2890158,
+            "raw_reply_hex": "127fef7ff7d51a17",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 3,
+            "name": "J3",
+            "connected": true,
+            "position_rad": 0.009678492408636573,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": 1.4096654310613903,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 28.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.03917527198791504,
+            "received_unix_time_second": 1796427762.2895083,
+            "raw_reply_hex": "1380327ff967191c",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 4,
+            "name": "J4",
+            "connected": true,
+            "position_rad": 0.000479133287556266,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": 0.4508812829187313,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.03906846046447754,
+            "received_unix_time_second": 1796427762.2896156,
+            "raw_reply_hex": "1480027ff8741917",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 5,
+            "name": "J5",
+            "connected": true,
+            "position_rad": -0.004312199588006394,
+            "velocity_rad_s": -0.0073260073260073,
+            "current_a": -0.015696519110765656,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.038956403732299805,
+            "received_unix_time_second": 1796427762.2897282,
+            "raw_reply_hex": "157fe97ff7fe1917",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 6,
+            "name": "J6",
+            "connected": true,
+            "position_rad": 0.003545586327916368,
+            "velocity_rad_s": -0.0073260073260073,
+            "current_a": -0.015917500511695853,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.041349172592163086,
+            "received_unix_time_second": 1796427762.2873366,
+            "raw_reply_hex": "1680127ff7fe1a17",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 7,
+            "name": "Gripper",
+            "connected": true,
+            "position_rad": 1.5708863965819793,
+            "velocity_rad_s": -0.0073260073260073,
+            "current_a": -0.015438187361387145,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 22.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.041208744049072266,
+            "received_unix_time_second": 1796427762.2874775,
+            "raw_reply_hex": "17a0047ff7fe1916",
+            "status_label": "Enabled (torque/control on)"
+          }
+        ],
+        "joints_rad": [
+          -0.0018207064927138106,
+          -0.0031622796978713554,
+          0.009678492408636573,
+          0.000479133287556266,
+          -0.004312199588006394,
+          0.003545586327916368
+        ],
+        "joints_deg": [
+          -0.10431879776456791,
+          -0.18118528032793377,
+          0.5545367670642821,
+          0.027452315201202088,
+          -0.24707083681081876,
+          0.20314713248889543
+        ],
+        "gripper": {
+          "opening": 0.9875,
+          "stroke_mm": 79.0,
+          "position_rad": 1.5708863965819793,
+          "velocity_rad_s": -0.0073260073260073
+        },
+        "warnings": [],
+        "session_state": "parked",
+        "broker_reset": {
+          "version": 1,
+          "needed": false
+        },
+        "super_reset": {
+          "version": 1
+        },
+        "clean_startup_policy": {
+          "reset_required": false,
+          "reason": "clean"
+        },
+        "stop_generation": 26,
+        "resume_required": false,
+        "motion_owner": null,
+        "queue_position": null,
+        "parked": true
+      },
+      "errors": [],
+      "operator_initialization_required": null
+    },
+    "right": {
+      "capabilities": {
+        "operations": [
+          "capabilities",
+          "observe",
+          "enable",
+          "plan",
+          "move",
+          "nudge_plan",
+          "nudge_move",
+          "gripper",
+          "park",
+          "unpack",
+          "disable",
+          "stop",
+          "reset_broker",
+          "super_reset",
+          "turn_start",
+          "turn_end",
+          "telemetry",
+          "camera_frame",
+          "project_pixel"
+        ],
+        "rental_prepare_protocol": 1,
+        "rental_renewal_protocol": 1,
+        "rental_prepare_available": true,
+        "rental_prepare_blocked": null,
+        "modes": [
+          "independent"
+        ],
+        "cooperative": "placeholder",
+        "scheduling": "independent enabled sessions; one motion operation at a time",
+        "orientations": [
+          "downward",
+          "tilted",
+          "maintain"
+        ],
+        "maintain_orientation_protocol": 1,
+        "tilted_orientation_protocol": 1,
+        "short_translation_protocol": 1,
+        "motion_envelopes": [
+          "short_translation"
+        ],
+        "position_frame": "wood",
+        "position_units": "mm",
+        "gripper_units": "normalized_opening",
+        "explicit_operator_enable": true,
+        "protocol_version": 1,
+        "adapter_source_sha256": {
+          "metal_armfarm_bridge.py": "fd4c9ffdba8a565d658911fc85243713718b605a926322e0b2c3ef82ce8fdaec",
+          "metal_armfarm_worker.py": "f8731fb399bbdada9c91c7bd21e03346f39046b424a15d787a8c33c93ff650fd",
+          "metal_peer_state.py": "7f57ebe7c4dfc7f068faff1d9e6b87a7685168adcb0d33c40d10d5b8716cdf63",
+          "metal_motion_guard.py": "5fe7c88bca71e189e394feff41446adf5ee10a90a6f4201821229c9521865aef",
+          "metal_gripper_pair.py": "2c60f53e00ea38267ebd913d985953fa38ead9f4e72d77f60481efddcfa08784",
+          "metal_pair_barrier.py": "9c965092ce063ffab03e871a3fe56f41e31dca68c0a1933594abd398ef005e53",
+          "metal_pair_coordinator.py": "cba68faa0d997fb81695f8be683257dad135d703056f47e958421e96a2957d8b",
+          "metal_pair_payload.py": "cbd7fafb5066518287ef4a018fda6f37f1a58a91cddb7120513b0c68ee0ddd4e",
+          "metal_peer_scene.py": "77b9bb8b40d836c80debb0413f0096c4e1f814fcf942d3eecabc211f22a6980d",
+          "metal_station_arm.py": "98acf79eb5d850bce333b932570b278c76978b941983bb4a3a2ebfd4caad7761",
+          "emma_joint_profile.py": "212ba3487f30e195ab9734ad9bc9e0fa69a3e4c5260033e87ca8ebb7e216c6d7",
+          "metal_rental.py": "4d8b107d25c0c0066d9958be675d2f71067a74410ba35027470b8a8ced619475",
+          "metal_rental_reads.py": "5f29d711d2827eda5e602c344be1c2bd1c0d8b0997522e58ec16f9c25c8a00ce",
+          "metal_rental_prepare.py": "1e98bced0fa072038ae9a4759a39850b362368b1e236fd592ec30ee59d0aa0a0",
+          "metal_projection.py": "37beaa204357fe3f6a38eec658a2a71e6a4a942368b97f5cc2271dcfbc33d8f1",
+          "metal_kinematic_model.py": "9c84c86dd4d650ac795be48c112bd48df27c56644a2cb19b1abef376f2e61cd1",
+          "metal_move_group.launch.py": "c1181c4adceec6a5abf68831302997fd436b9853769f37faa3f258961ea9796b",
+          "metal_session_recording.py": "b020f7d63b554ab29fce7c9f205d16b23f34153616cef9d5bab48b1389445bbe",
+          "metal_evidence.py": "0db0da1fd8c393754e0cb9e565c81de3c991150da153a5602093bd6aade29d31",
+          "metal_motion_trace.py": "346af7252d2b6a7004fe98a1902c3d93b74e012bbc49f9d69f688b57ab9698cf",
+          "metal_startup_policy.py": "fbddb51424b40e659217ef74fd74d00c759c7bc8e6c4b92895620b2bc9671845",
+          "metal_ownership.py": "8e7feca45e3892e2318bfeb6cc0d92bf3216e2dda6903ee223118448411c3a87",
+          "metal_operator_access.py": "b0045238bb4947b170242909220f59a6061ab1e38ee2cef80e9e2072d0cd74b7",
+          "run-metal-armfarm-worker.sh": "f64fcfc89e056f702352c956f64be103c0c2364451e9a3191738edd147fde023",
+          "../shared-joint-profile.json": "3d65b918e4a8775b59908250f8ae8bef70cd5d1f2f88cc1a778b065928c6c701",
+          "../left-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../right-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../camera-wood-frame-provisional.json": "88ad695c81add82065e2b27b471c5e61489ef014529f45e037a6905e275ac120",
+          "../right-camera-wood-frame-provisional.json": "a39162a34086d3b08c54b117a542d5c9e9797ec26656de0a502ef193dc42b4a4",
+          "../metal_sdk/lib/x64/libmetal_sdk_x64.so": "73bd7b34187e893d144a2fbabcfc9d12ec0b6e5850b1ee19163565ef9bc1d8d4"
+        },
+        "strict_feedback_protocol": 1,
+        "read_api_protocol": 1,
+        "pixel_projection_protocol": 1,
+        "telemetry_views": [
+          "simple",
+          "full"
+        ],
+        "cameras": [
+          {
+            "id": "overhead",
+            "format": "image/jpeg",
+            "timestamp_basis": "HTTP request/receipt; exposure unavailable"
+          },
+          {
+            "id": "wrist_right",
+            "format": "image/jpeg",
+            "timestamp_basis": "HTTP request/receipt; exposure unavailable"
+          }
+        ],
+        "state_definitions": {
+          "session_state": "Session lifecycle; parked replaces the legacy fold state.",
+          "parked": "Boolean: session confirms the folded parking pose. False means no current parked confirmation. This is not a motor-enable flag or a fresh geometric measurement.",
+          "actions": "park folds into the parking pose; unpack follows the commissioned departure corridor from a confirmed parked start; a guarded move also unfolds as needed. Enabling at the supported pose also confirms parked. Parking retains motor torque.",
+          "recovery_required": "Legacy current-arm interrupted-session recovery flag. False is not a general motion-ready verdict; live session faults and peer recovery can still block motion. See recovery_assessment."
+        },
+        "recovery_required": false,
+        "clean_startup_policy": {
+          "reset_required": false,
+          "reason": "clean"
+        },
+        "warnings": [],
+        "session_state": "parked",
+        "parked": true,
+        "ownership": {
+          "station": "emma-p2",
+          "mode": "dual",
+          "generation": 2
+        },
+        "rental_profile": {
+          "protocol_version": 1,
+          "profile_generation": 2,
+          "boot_id": "ab3fb9ea-8ac1-42eb-8701-9d2f661962cf",
+          "arms": [
+            "left",
+            "right"
+          ],
+          "blocked_arms": []
+        },
+        "recovery_assessment": {
+          "scope": "Current-arm session flags only; peer readiness is not assessed by this query.",
+          "interrupted_session_recovery_required": false,
+          "current_arm_session_state": "parked",
+          "peer_recovery_required": null,
+          "motion_readiness_verified": false,
+          "definition": "recovery_required=false does not rule out a live session fault or a peer fault. A guarded preview can still reject with peer_recovery_required. Inspect the actual rejection and fresh feedback; do not reset, resume or retry automatically."
+        },
+        "target_reference": {
+          "name": "finger_tip_midpoint",
+          "definition": "Shared URDF midpoint between finger-tip ends, not the centre of the jaw body.",
+          "configuration_key": "right_link6_T_jaw_midpoint_translation_m",
+          "verification_scope": "Model reference; not independent physical calibration or clearance verification."
+        },
+        "motor_status_definitions": {
+          "0": "Motor disabled: torque/control off.",
+          "1": "Motor enabled: torque/control on. This is not parked, reached, or task success.",
+          "other": "Inspect motor faults. A missing or stale status is not proof of disabled motors."
+        },
+        "client_expansions": {
+          "rotate-plan": "Preview a gripper-relative rotation using a sampled pose and existing guarded planning; no commanded motion.",
+          "rotate": "Preview then execute the resolved absolute pose through existing guarded move. No motor enable or pause resume.",
+          "rotation_axes": [
+            "yaw-left",
+            "yaw-right",
+            "pitch-up",
+            "pitch-down",
+            "roll-positive",
+            "roll-negative"
+          ],
+          "rotation_degrees": "(0,90]",
+          "rotation_reference": "Measured link6: +X forward, +Y right, +Z tool-up. yaw-left turns forward toward -Y; pitch-up toward +Z; positive roll is right-hand about +X. Tool-up is not world-up.",
+          "rotation_pivot": "Model finger-tip midpoint stays at the sampled wood XYZ target; the path may translate and sweeps the gripper."
+        },
+        "contract_reference": "python3 tools/arm_client.py contract --contract-operation NAME"
+      },
+      "provenance": {
+        "telemetry_available": false
+      },
+      "observation": {
+        "arm": "right",
+        "state": "parked",
+        "source": "native_motor_feedback",
+        "sample_unix_time_second": 1796427762.593231,
+        "age_seconds": 0.026318073272705078,
+        "fresh": true,
+        "recording_path": "/home/rbalakit/metal-recordings/20261204T234108Z-967ad299.sqlite3",
+        "recording_session_id": "20261204T234108Z-967ad299",
+        "worker_pid": 3194035,
+        "worker_starttime": "8807370",
+        "os_boot_id": "ab3fb9ea-8ac1-42eb-8701-9d2f661962cf",
+        "adapter_source_sha256": {
+          "metal_armfarm_bridge.py": "fd4c9ffdba8a565d658911fc85243713718b605a926322e0b2c3ef82ce8fdaec",
+          "metal_armfarm_worker.py": "f8731fb399bbdada9c91c7bd21e03346f39046b424a15d787a8c33c93ff650fd",
+          "metal_peer_state.py": "7f57ebe7c4dfc7f068faff1d9e6b87a7685168adcb0d33c40d10d5b8716cdf63",
+          "metal_motion_guard.py": "5fe7c88bca71e189e394feff41446adf5ee10a90a6f4201821229c9521865aef",
+          "metal_gripper_pair.py": "2c60f53e00ea38267ebd913d985953fa38ead9f4e72d77f60481efddcfa08784",
+          "metal_pair_barrier.py": "9c965092ce063ffab03e871a3fe56f41e31dca68c0a1933594abd398ef005e53",
+          "metal_pair_coordinator.py": "cba68faa0d997fb81695f8be683257dad135d703056f47e958421e96a2957d8b",
+          "metal_pair_payload.py": "cbd7fafb5066518287ef4a018fda6f37f1a58a91cddb7120513b0c68ee0ddd4e",
+          "metal_peer_scene.py": "77b9bb8b40d836c80debb0413f0096c4e1f814fcf942d3eecabc211f22a6980d",
+          "metal_station_arm.py": "98acf79eb5d850bce333b932570b278c76978b941983bb4a3a2ebfd4caad7761",
+          "emma_joint_profile.py": "212ba3487f30e195ab9734ad9bc9e0fa69a3e4c5260033e87ca8ebb7e216c6d7",
+          "metal_rental.py": "4d8b107d25c0c0066d9958be675d2f71067a74410ba35027470b8a8ced619475",
+          "metal_rental_reads.py": "5f29d711d2827eda5e602c344be1c2bd1c0d8b0997522e58ec16f9c25c8a00ce",
+          "metal_rental_prepare.py": "1e98bced0fa072038ae9a4759a39850b362368b1e236fd592ec30ee59d0aa0a0",
+          "metal_projection.py": "37beaa204357fe3f6a38eec658a2a71e6a4a942368b97f5cc2271dcfbc33d8f1",
+          "metal_kinematic_model.py": "9c84c86dd4d650ac795be48c112bd48df27c56644a2cb19b1abef376f2e61cd1",
+          "metal_move_group.launch.py": "c1181c4adceec6a5abf68831302997fd436b9853769f37faa3f258961ea9796b",
+          "metal_session_recording.py": "b020f7d63b554ab29fce7c9f205d16b23f34153616cef9d5bab48b1389445bbe",
+          "metal_evidence.py": "0db0da1fd8c393754e0cb9e565c81de3c991150da153a5602093bd6aade29d31",
+          "metal_motion_trace.py": "346af7252d2b6a7004fe98a1902c3d93b74e012bbc49f9d69f688b57ab9698cf",
+          "metal_startup_policy.py": "fbddb51424b40e659217ef74fd74d00c759c7bc8e6c4b92895620b2bc9671845",
+          "metal_ownership.py": "8e7feca45e3892e2318bfeb6cc0d92bf3216e2dda6903ee223118448411c3a87",
+          "metal_operator_access.py": "b0045238bb4947b170242909220f59a6061ab1e38ee2cef80e9e2072d0cd74b7",
+          "run-metal-armfarm-worker.sh": "f64fcfc89e056f702352c956f64be103c0c2364451e9a3191738edd147fde023",
+          "../shared-joint-profile.json": "3d65b918e4a8775b59908250f8ae8bef70cd5d1f2f88cc1a778b065928c6c701",
+          "../left-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../right-gravity-offsets.txt": "84623a99f930d354d2a0363d0b0976b710996d9c4b35d6cbf9e8db06ee9601bd",
+          "../camera-wood-frame-provisional.json": "88ad695c81add82065e2b27b471c5e61489ef014529f45e037a6905e275ac120",
+          "../right-camera-wood-frame-provisional.json": "a39162a34086d3b08c54b117a542d5c9e9797ec26656de0a502ef193dc42b4a4",
+          "../metal_sdk/lib/x64/libmetal_sdk_x64.so": "73bd7b34187e893d144a2fbabcfc9d12ec0b6e5850b1ee19163565ef9bc1d8d4"
+        },
+        "source_revision": "6be2e26bf0ebfeaf157e4c981c070ce06898d225",
+        "sdk_header_sha256": "bfa64cef4f138852b4bf76af32c0fc4f78dbed8b06dbf422c628a0c9c2b70674",
+        "feedback_source_sha256": {
+          "decoder": "2436804c3097b8cea3030f0cb1562cc447e72601b5e848347a4d923ed392b778",
+          "sdk_header": "bfa64cef4f138852b4bf76af32c0fc4f78dbed8b06dbf422c628a0c9c2b70674"
+        },
+        "motors": [
+          {
+            "id": 1,
+            "name": "J1",
+            "connected": true,
+            "position_rad": 0.0016290531776913043,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": -0.009798112705637517,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 22.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.026320934295654297,
+            "received_unix_time_second": 1796427762.593231,
+            "raw_reply_hex": "1180087ff7fd1716",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 2,
+            "name": "J2",
+            "connected": true,
+            "position_rad": -0.0016290531776913043,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": -0.6625964154402177,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 22.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.025832414627075195,
+            "received_unix_time_second": 1796427762.5937204,
+            "raw_reply_hex": "127ff77ff7d61916",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 3,
+            "name": "J3",
+            "connected": true,
+            "position_rad": 0.007570305943389003,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": 1.295442997757003,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 27.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.02535533905029297,
+            "received_unix_time_second": 1796427762.5941982,
+            "raw_reply_hex": "1380277ff949191b",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 4,
+            "name": "J4",
+            "connected": true,
+            "position_rad": 9.58266575112532e-05,
+            "velocity_rad_s": -0.0024420024420024333,
+            "current_a": 0.4518838883198714,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.025253772735595703,
+            "received_unix_time_second": 1796427762.5943003,
+            "raw_reply_hex": "1480007ff8731817",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 5,
+            "name": "J5",
+            "connected": true,
+            "position_rad": -0.0016290531776913043,
+            "velocity_rad_s": -0.0073260073260073,
+            "current_a": -0.026070659551822466,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.025136947631835938,
+            "received_unix_time_second": 1796427762.5944176,
+            "raw_reply_hex": "157ff77ff7fd1a17",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 6,
+            "name": "J6",
+            "connected": true,
+            "position_rad": 0.009486839093614067,
+            "velocity_rad_s": -0.0073260073260073,
+            "current_a": -0.005247460811697643,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.024994373321533203,
+            "received_unix_time_second": 1796427762.594561,
+            "raw_reply_hex": "1680317ff7ff1917",
+            "status_label": "Enabled (torque/control on)"
+          },
+          {
+            "id": 7,
+            "name": "Gripper",
+            "connected": true,
+            "position_rad": 1.5728029297322041,
+            "velocity_rad_s": -0.0073260073260073,
+            "current_a": -0.005252663604341968,
+            "current_source": "inferred_phase_current",
+            "temperature_c": 23.0,
+            "status": 1,
+            "faults": [],
+            "age_seconds": 0.0249025821685791,
+            "received_unix_time_second": 1796427762.5946536,
+            "raw_reply_hex": "17a00e7ff7ff1a17",
+            "status_label": "Enabled (torque/control on)"
+          }
+        ],
+        "joints_rad": [
+          0.0016290531776913043,
+          -0.0016290531776913043,
+          0.007570305943389003,
+          9.58266575112532e-05,
+          -0.0016290531776913043,
+          0.009486839093614067
+        ],
+        "joints_deg": [
+          0.09333787168408708,
+          -0.09333787168408708,
+          0.433746580178993,
+          0.005490463040240417,
+          -0.09333787168408708,
+          0.5435558409838013
+        ],
+        "gripper": {
+          "opening": 0.9875,
+          "stroke_mm": 79.0,
+          "position_rad": 1.5728029297322041,
+          "velocity_rad_s": -0.0073260073260073
+        },
+        "warnings": [],
+        "session_state": "parked",
+        "broker_reset": {
+          "version": 1,
+          "needed": false
+        },
+        "super_reset": {
+          "version": 1
+        },
+        "clean_startup_policy": {
+          "reset_required": false,
+          "reason": "clean"
+        },
+        "stop_generation": 30,
+        "resume_required": false,
+        "motion_owner": null,
+        "queue_position": null,
+        "parked": true
+      },
+      "errors": [],
+      "operator_initialization_required": null
+    }
+  },
+  "missing_cameras": [],
+  "cameras": {
+    "overhead": {
+      "available": true,
+      "metadata": {
+        "available": true,
+        "camera_id": "overhead",
+        "frame_id": "operator-7fbebfa559764581bede65fa7cda9bb5",
+        "total_bytes": 138974,
+        "sha256": "af15942ad83658cb6b2a8224340a281c819d0bd01d67b4d3791c53b2c3fb8060",
+        "receive_unix_s": 1796427762.6884081,
+        "exposure_time_known": false,
+        "source": "operator_camera_helper",
+        "projection_supported": true,
+        "receipt_age_s": 0.012981414794921875
+      },
+      "projection_check": {
+        "pixel": [
+          640.0,
+          360.0
+        ],
+        "image_size": [
+          1280,
+          720
+        ],
+        "height_mm": 0.0,
+        "wood_xyz_mm": [
+          -9.75,
+          23.95,
+          0.0
+        ],
+        "image_sha256": "af15942ad83658cb6b2a8224340a281c819d0bd01d67b4d3791c53b2c3fb8060",
+        "geometry_status": "Installed for operator XYZ validation only; physical multi-point hover checks pending",
+        "geometry_status_scope": "Verbatim metadata from the loaded camera/wood projection calibration file; not live motor, broker, motion-approval or fault status. Projection accuracy requires independent validation; this query does not validate calibration or authorize motion.",
+        "camera_role": "top",
+        "query_kind": "geometry_only",
+        "coordinate_frame": "wood",
+        "position_units": "mm",
+        "pixel_convention": "u right, v down; top image only",
+        "point_semantics": "Image-feature ray/height-plane intersection or supplied point; not an inferred grasp pose, fingertip location, motion command or success verdict",
+        "frame_id": "operator-7fbebfa559764581bede65fa7cda9bb5"
+      }
+    },
+    "wrist_left": {
+      "available": true,
+      "metadata": {
+        "available": true,
+        "camera_id": "wrist_left",
+        "frame_id": "operator-27437092e6b54cafba90e5f9a7e0f78e",
+        "total_bytes": 136653,
+        "sha256": "7555a86b0750c6896029fb24fd9d1d1c0915334cc9e14e204b7e03615ecbed1e",
+        "receive_unix_s": 1796427763.122622,
+        "exposure_time_known": false,
+        "source": "operator_camera_helper",
+        "projection_supported": false,
+        "receipt_age_s": 0.013677835464477539
+      }
+    },
+    "wrist_right": {
+      "available": true,
+      "metadata": {
+        "available": true,
+        "camera_id": "wrist_right",
+        "frame_id": "operator-57d8f723d38945b8acb9061f7e52458c",
+        "total_bytes": 141882,
+        "sha256": "dfd5458c551736fd568a10e9c8fbfed3c70225cd315a31287941c409c9ab5117",
+        "receive_unix_s": 1796427763.1931112,
+        "exposure_time_known": false,
+        "source": "operator_camera_helper",
+        "projection_supported": false,
+        "receipt_age_s": 0.011148452758789062
+      }
+    }
+  },
+  "external_watchdog_confirmed": false,
+  "ready": true
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "armfarm-bench"
+version = "0.3.0"
+description = "Tool-only, asynchronous, two-arm model benchmark application"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "inspect-ai==0.3.294", "openai>=3.4,<4", "anthropic>=2,<3",
+  "google-genai>=3.3,<4", "pydantic>=2.11,<3", "filelock>=3.18,<4",
+  "pillow>=11,<13",
+]
+
+[project.scripts]
+armfarm-bench = "armfarm_bench.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-asyncio>=1,<2", "ruff>=0.14,<1", "build>=1,<2"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "--basetemp=artifacts/pytest"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

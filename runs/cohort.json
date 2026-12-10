@@ -1,0 +1,82 @@
+{
+  "created_utc": "2026-12-09T23:47:43.936290+00:00",
+  "source_revision": "24f104c3ccfcb80944792ff3b15b203b110e25d3",
+  "selection": {
+    "models": [
+      "anthropic/claude-fable-5-2",
+      "openai/gpt-6.2-astra"
+    ],
+    "reasoning_effort": "medium",
+    "exact_prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task"
+  },
+  "experiment_count": 12,
+  "station_session_count": 36,
+  "retained_experiment_ids": [
+    "sort-six-astra-medium-20261209T175915Z",
+    "sort-six-astra-medium-repeat-20261209T195611Z",
+    "sort-six-astra-medium-repeat-20261209T203308Z",
+    "sort-six-astra-medium-repeat-20261209T214937Z",
+    "sort-six-astra-medium-repeat-20261209T221828Z",
+    "sort-six-astra-medium-repeat-20261209T225421Z",
+    "sort-six-fable-coordination-20261204T223416Z",
+    "sort-six-fable-coordination-20261207T221231Z",
+    "sort-six-fable-coordination-20261207T230300Z",
+    "sort-six-fable-coordination-repeat-20261204T234101Z",
+    "sort-six-fable-coordination-repeat-20261207T194347Z",
+    "sort-six-fable-coordination-repeat-20261207T212737Z"
+  ],
+  "removed_experiment_ids": [
+    "sort-six-astra-repeat-20261209T163339Z",
+    "sort-six-fable-5-2-20261204T205013Z",
+    "sort-six-fable-5-2-20261204T211548Z"
+  ],
+  "all_station_manifests_verified": true,
+  "all_initial_images_precede_first_model_request": true,
+  "all_initial_cube_orders_identical": false,
+  "common_initial_order": {
+    "emma-p2": [
+      2,
+      4
+    ],
+    "emma-p1": [
+      0,
+      5
+    ],
+    "emma-p0": [
+      1,
+      3
+    ]
+  },
+  "common_order_experiments": 10,
+  "different_order_experiment_ids": [
+    "sort-six-fable-coordination-20261204T223416Z",
+    "sort-six-astra-medium-repeat-20261209T195611Z"
+  ],
+  "raw_evidence_and_outcome_labels_preserved": true,
+  "table_row_counts": {
+    "data/experiments.jsonl": {
+      "before": 15,
+      "after": 12
+    },
+    "data/episodes.jsonl": {
+      "before": 45,
+      "after": 36
+    },
+    "data/events.jsonl": {
+      "before": 58266,
+      "after": 52213
+    },
+    "data/chat.jsonl": {
+      "before": 426,
+      "after": 374
+    },
+    "data/images.jsonl": {
+      "before": 872,
+      "after": 744
+    },
+    "media/metadata.jsonl": {
+      "before": 15,
+      "after": 12
+    }
+  }
+}

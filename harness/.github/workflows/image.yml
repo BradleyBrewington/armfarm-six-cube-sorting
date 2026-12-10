@@ -1,0 +1,44 @@
+name: Publish application image
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and verify the image
+        id: build
+        run: |
+          IMAGE=ghcr.io/earthship-corporation/armfarm-bench
+          docker build -t "$IMAGE:${GITHUB_SHA}" .
+          docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --tmpfs /tmp:rw,mode=1777 --tmpfs /data:rw,mode=1777 "$IMAGE:${GITHUB_SHA}" demo --out /data
+      - name: Retain tested image for registry-independent installation
+        run: |
+          set -euo pipefail
+          IMAGE=ghcr.io/earthship-corporation/armfarm-bench
+          mkdir -p artifacts/image
+          docker save "$IMAGE:${GITHUB_SHA}" | gzip > artifacts/image/armfarm-bench-linux-amd64.tar.gz
+          docker image inspect --format='{{.Id}}' "$IMAGE:${GITHUB_SHA}" > artifacts/image/image-id.txt
+          printf '%s\n' "$IMAGE:${GITHUB_SHA}" > artifacts/image/image-tag.txt
+          cd artifacts/image
+          sha256sum armfarm-bench-linux-amd64.tar.gz > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: armfarm-bench-linux-amd64-${{ github.sha }}
+          path: artifacts/image/
+          retention-days: 14
+          compression-level: 0
+          if-no-files-found: error
+      - name: Publish commit tag and image digest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          IMAGE=ghcr.io/earthship-corporation/armfarm-bench
+          printf '%s' "$GH_TOKEN" | docker login ghcr.io -u "${GITHUB_ACTOR}" --password-stdin
+          docker push "$IMAGE:${GITHUB_SHA}"
+          docker inspect --format='{{index .RepoDigests 0}}' "$IMAGE:${GITHUB_SHA}" >> "$GITHUB_STEP_SUMMARY"

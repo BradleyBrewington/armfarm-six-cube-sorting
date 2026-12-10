@@ -1,0 +1,25 @@
+{
+  "allocation_id": "sort-six-astra-medium-repeat-20261209T214937Z",
+  "task_id": "sort-six-cubes",
+  "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+  "model": "openai/gpt-6.2-astra",
+  "reasoning_capture": "summary",
+  "reasoning_effort": "medium",
+  "max_output_tokens": 4096,
+  "limits": {
+    "wall_time_s": null,
+    "model_timeout_s": 90.0,
+    "max_model_calls": null,
+    "max_tool_calls": null,
+    "max_actions": null,
+    "max_images": null,
+    "max_total_tokens": null
+  },
+  "required_cameras": [
+    "overhead",
+    "wrist_left",
+    "wrist_right"
+  ],
+  "require_projection": true,
+  "operator_approvals": []
+}

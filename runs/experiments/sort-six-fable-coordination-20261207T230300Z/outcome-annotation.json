@@ -1,0 +1,40 @@
+{
+  "task_success": false,
+  "source": "Assistant review of action receipts, station summaries and shared chat",
+  "scope": "Shared physical six-cube sort across all three stations",
+  "final_boards_left_to_right": {
+    "emma-p2": [
+      2,
+      4
+    ],
+    "emma-p1": [
+      0,
+      5
+    ],
+    "emma-p0": [
+      1,
+      3
+    ]
+  },
+  "cross_station_transfers": 0,
+  "completed_physical_actions": 0,
+  "reason": "No physical action completed; all agents ended the task after repeated inverse-kinematics rejections, reporting cubes untouched.",
+  "evidence_images": [
+    {
+      "station_id": "emma-p0",
+      "file_name": "assets/sort-six-fable-coordination-20261207T230300Z/emma-p0/image-42a4c119071458ec57b826f096e4bd164c89b46b65eaedb9d5761506b011079d.jpg",
+      "timestamp_utc": "2026-12-07T23:06:19.140254+00:00"
+    },
+    {
+      "station_id": "emma-p1",
+      "file_name": "assets/sort-six-fable-coordination-20261207T230300Z/emma-p1/image-15c5758c7e18747438cd37105cecfba365e4657db65bd7e338d840aeba123e6d.jpg",
+      "timestamp_utc": "2026-12-07T23:06:43.197001+00:00"
+    },
+    {
+      "station_id": "emma-p2",
+      "file_name": "assets/sort-six-fable-coordination-20261207T230300Z/emma-p2/image-d9e6ff5ae6f0e6e4e4155c546c85a24efd4d87fcc0a63559a4eb5464d87da828.jpg",
+      "timestamp_utc": "2026-12-07T23:06:29.564435+00:00"
+    }
+  ],
+  "original_harness_physical_success": "unscored"
+}

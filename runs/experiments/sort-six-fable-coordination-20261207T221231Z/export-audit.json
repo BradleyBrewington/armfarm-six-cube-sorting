@@ -1,0 +1,83 @@
+{
+  "evidence_complete": true,
+  "redacted_fields": {
+    "hf_token": 0,
+    "api_secret": 0,
+    "bearer": 0,
+    "private_key": 0
+  },
+  "source_transfer_checksums": [
+    {
+      "host": "emma-p0",
+      "run_id": "20261207T221458Z-0a555f0bbd7c",
+      "files": {
+        "image-db69844b122d9d61adb9ead3f4f58ac1e72e7f4b3570b8c2158bc319c5741d3e.jpg": "db69844b122d9d61adb9ead3f4f58ac1e72e7f4b3570b8c2158bc319c5741d3e",
+        "reasoning.jsonl": "8ee1ced4a932cd35bc959878b67c36e889cff2c97599a16793942b4992564455",
+        "image-7c79b9ef6e601285406fbf3e0aaab5dd95db1ad1c4af6fc3158fc1526efa405c.jpg": "7c79b9ef6e601285406fbf3e0aaab5dd95db1ad1c4af6fc3158fc1526efa405c",
+        "image-e965b4b1ef8f9f89d4342c4926144c0da1baade6cc67eae1433a717da956b74c.jpg": "e965b4b1ef8f9f89d4342c4926144c0da1baade6cc67eae1433a717da956b74c",
+        "image-de66cceee0dda42d13e555aebf6eded758d4245dd615fb6212ec0745af6b8e1b.jpg": "de66cceee0dda42d13e555aebf6eded758d4245dd615fb6212ec0745af6b8e1b",
+        "image-1ce864213532f189460079996782de2a109978a2ac59a720cd67a84c8c4f93b6.jpg": "1ce864213532f189460079996782de2a109978a2ac59a720cd67a84c8c4f93b6",
+        "image-c20bbc2e167e674dcc0a40a419dee84c8d8305d81c4bd3c77db79b78e34b52b4.jpg": "c20bbc2e167e674dcc0a40a419dee84c8d8305d81c4bd3c77db79b78e34b52b4",
+        "image-2fc6c05c1eb45ec75b8430f05ddd01f41f19ad3d1c906fd93fd8ddfe260c06ad.jpg": "2fc6c05c1eb45ec75b8430f05ddd01f41f19ad3d1c906fd93fd8ddfe260c06ad",
+        "events.jsonl": "5baaffab9b0a851a0ffa8aeaa314b78ace886a575f568071b04aaa230f6e6911",
+        "image-076f869288a8e8e3a51fa743718f4ada76a7e27cf49cd337ec01f84b50bc655d.jpg": "076f869288a8e8e3a51fa743718f4ada76a7e27cf49cd337ec01f84b50bc655d",
+        "image-7ff44a9dd6e03f49fc68e7f3f03344bdbae16f45f854ff5519fc40199b87f8ff.jpg": "7ff44a9dd6e03f49fc68e7f3f03344bdbae16f45f854ff5519fc40199b87f8ff",
+        "image-f3176e6ff6ec047410d21005ed9ef97d4aa493684fee5dfe985401150964302b.jpg": "f3176e6ff6ec047410d21005ed9ef97d4aa493684fee5dfe985401150964302b",
+        "image-932dfecdc5a0129d692fe10547f94dac14d95d1aecc987c4a48030a2709c7866.jpg": "932dfecdc5a0129d692fe10547f94dac14d95d1aecc987c4a48030a2709c7866",
+        "image-11e8bf97e31ea3999e7de17efb1fe07572bab34a4d7c8dde902c4785d1ed1701.jpg": "11e8bf97e31ea3999e7de17efb1fe07572bab34a4d7c8dde902c4785d1ed1701",
+        "image-5794ec903aa7f4f4b70a8ef103f96e31eb1819c2fccee2886f9dcbf9e6a7989c.jpg": "5794ec903aa7f4f4b70a8ef103f96e31eb1819c2fccee2886f9dcbf9e6a7989c",
+        "summary.json": "934d170435536f87ddce6dcc6b718bc41a392041d3ad3b67e7eaab25bb1e2775",
+        "preflight.json": "5578b385bfd536e8bc0a447e8722d04328293418f5b64339e3c0103405adec07",
+        "image-15db4edb1b8ae05b3abf7f36bb048e4f062d0c5f4a1bbbde7eff0bec863542ae.jpg": "15db4edb1b8ae05b3abf7f36bb048e4f062d0c5f4a1bbbde7eff0bec863542ae",
+        "image-0bf169314030b4aa4d62d308f8c831110439b75c8c8c5db193a3567149c1bec0.jpg": "0bf169314030b4aa4d62d308f8c831110439b75c8c8c5db193a3567149c1bec0",
+        "image-8622a7425c5eb477088c746ae103ab95e9194a061e8b335cac1c104c8ef31e1e.jpg": "8622a7425c5eb477088c746ae103ab95e9194a061e8b335cac1c104c8ef31e1e",
+        "manifest.json": "e32d73ea91c8403fd1ae7c469d8f2d462ceeb804f942ebadbcd30fd2ca4e64b5"
+      }
+    },
+    {
+      "host": "emma-p1",
+      "run_id": "20261207T221458Z-c0f4f76af96e",
+      "files": {
+        "manifest.json": "d6ce5a3a63da964ac1ed98beb56544a839f42c05e28e0a5f22c7bf8492144ab2",
+        "image-adb1cdc895e6832ed65c89e4dea11150070d5b1980b07edb131ea05e88aced6b.jpg": "adb1cdc895e6832ed65c89e4dea11150070d5b1980b07edb131ea05e88aced6b",
+        "preflight.json": "e27ecf14b617ec2dcca216e8af6868fd4859dce32e927c983d62f1f0aadd6c4f",
+        "reasoning.jsonl": "86102367341b8632aff53a80cd925cbeb889f52b997b6ab8ddd1b1c79064b99c",
+        "image-1824815382f53233b2256ec7d2b71d683aa504a175235f759192376eee8ec634.jpg": "1824815382f53233b2256ec7d2b71d683aa504a175235f759192376eee8ec634",
+        "image-453aae6082ef00b99c767c561d1ebf0e673c84c3aec2f63cd8c3dea35c8cfb48.jpg": "453aae6082ef00b99c767c561d1ebf0e673c84c3aec2f63cd8c3dea35c8cfb48",
+        "image-f0168ae90e064965c41309bee3189371fb431c1ee0bdbadd8a2da6c5421b4328.jpg": "f0168ae90e064965c41309bee3189371fb431c1ee0bdbadd8a2da6c5421b4328",
+        "events.jsonl": "c0ebf21e3bb8ddbee8a1f56f1fce5fa9a06e662c676189b4dcccad87bc109f9f",
+        "image-17cbb4bec03851de958cb3711cd8d8c0b1a1c292daa1631bbfc250de2d028bdf.jpg": "17cbb4bec03851de958cb3711cd8d8c0b1a1c292daa1631bbfc250de2d028bdf",
+        "summary.json": "3be6e719e6d060c77aa00066d4d83b8b4a596be279e8c6db10a4cd0790cdd1cf"
+      }
+    },
+    {
+      "host": "emma-p2",
+      "run_id": "20261207T221457Z-4b94a35e5143",
+      "files": {
+        "image-7628694cc3b6d29becaa554ba104e31b4deb4efaddfc4ae2fff066933634bba5.jpg": "7628694cc3b6d29becaa554ba104e31b4deb4efaddfc4ae2fff066933634bba5",
+        "manifest.json": "fae4e61fd3fd189d9eb95104b4d1c492def1d13c788ac3ba421bd52f8eaf956d",
+        "image-b4422aa1fd9d9d34809e0b6580bf79c3967b6c79027c7fb57d042e065ce8f4c6.jpg": "b4422aa1fd9d9d34809e0b6580bf79c3967b6c79027c7fb57d042e065ce8f4c6",
+        "reasoning.jsonl": "cc7f88b0c7f35465ea56114c981ec374faf4953d7faf0511993b5407c2f544d7",
+        "summary.json": "d65b3ce386a2031ab67184fe22c2a8f3f7d2711bf2c3e548cc565e1012decdda",
+        "events.jsonl": "d6aa4d41e0b534a9f54bd3a17b95ab5e22e7bbd618b02eae345d73f76ed0e5d1",
+        "image-d062f1c6ec2bcf0e69ec9f51da3fd5dc8334cd76ff26e88e14d35557f9f903be.jpg": "d062f1c6ec2bcf0e69ec9f51da3fd5dc8334cd76ff26e88e14d35557f9f903be",
+        "image-1483f5c55baba30fbf787942d3ab7c40af75ae7f3e7f08059e71fe3de40357b3.jpg": "1483f5c55baba30fbf787942d3ab7c40af75ae7f3e7f08059e71fe3de40357b3",
+        "image-bddfc72656c4ac630d07525316831da0015941b3d3140d7fabfee77553df5288.jpg": "bddfc72656c4ac630d07525316831da0015941b3d3140d7fabfee77553df5288",
+        "image-5e62506085e3c66287b40886fb886e173840876440a43a80e40b24a19bdbce11.jpg": "5e62506085e3c66287b40886fb886e173840876440a43a80e40b24a19bdbce11",
+        "image-83706ecac3784f6bc1ba73afdb697809b8159351e3a0a9737e6ac6848c9aff3c.jpg": "83706ecac3784f6bc1ba73afdb697809b8159351e3a0a9737e6ac6848c9aff3c",
+        "preflight.json": "c095d76b7167c8dd2d18e1b9e372697afa62f715390970ed9d3dfff2016eea63"
+      }
+    }
+  ],
+  "trace_message_counts": {
+    "emma-p0": 188,
+    "emma-p1": 72,
+    "emma-p2": 229
+  },
+  "original_logs_retained_locally": true,
+  "raw_export_modifications": [
+    "opaque provider state and credential fields omitted",
+    "inline images extracted to referenced image files"
+  ],
+  "license": "Public experimental records at owner request; no redistribution or training license granted."
+}

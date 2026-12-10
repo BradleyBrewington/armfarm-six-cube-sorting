@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "filename": "common-control-runtime-20261117.tar.gz",
+  "sha256": "c92f73acd0b2ba4b141d06c4b5eff7d0fab22186dd041e1253240d2819ecd919",
+  "abi": "linux-x86_64-cpython-310",
+  "native_library_sha256": "73bd7b34187e893d144a2fbabcfc9d12ec0b6e5850b1ee19163565ef9bc1d8d4",
+  "python_binding_sha256": "b8134f580cffb17648c2db9130ed9073be37b41e8362e15aea791d4750fdfc59",
+  "vendor_source_in_artifact": true,
+  "shared_tool_midpoint_link6_m": [
+    0.16735,
+    0,
+    0
+  ],
+  "station_calibration_in_artifact": false
+}

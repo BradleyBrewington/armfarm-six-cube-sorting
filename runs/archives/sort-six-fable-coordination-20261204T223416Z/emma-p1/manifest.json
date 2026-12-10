@@ -1,0 +1,1663 @@
+{
+  "application_version": "0.3.0",
+  "inspect_ai_version": "0.3.294",
+  "station": {
+    "schema_version": 1,
+    "station_id": "emma-p1",
+    "backend": "operator",
+    "motion_mode": "station_serial",
+    "endpoints": {
+      "left": {
+        "transport": "operator_local",
+        "socket_path": null,
+        "ssh_host": null,
+        "ssh_user": null,
+        "identity_file": null,
+        "known_hosts_file": null,
+        "resource_id": null,
+        "operator_settings": "/home/rbalakit/armfarm/stations/emma-p1-left/settings.json",
+        "operator_client_dir": "/home/rbalakit/armfarm/stations/emma-p1-left/workspace/tools"
+      },
+      "right": {
+        "transport": "operator_local",
+        "socket_path": null,
+        "ssh_host": null,
+        "ssh_user": null,
+        "identity_file": null,
+        "known_hosts_file": null,
+        "resource_id": null,
+        "operator_settings": "/home/rbalakit/armfarm/stations/emma-p1-right/settings.json",
+        "operator_client_dir": "/home/rbalakit/armfarm/stations/emma-p1-right/workspace/tools"
+      }
+    },
+    "external_watchdog_confirmed": false,
+    "expected_controller_revision": null,
+    "rpc_timeout_s": 210.0,
+    "read_timeout_s": 15.0,
+    "max_observation_age_s": 2.0,
+    "fake_motion_s": 0.25,
+    "groupchat_config": "/home/bmbrewington4/.config/armfarm-groupchat/whole.json",
+    "identity_aliases": {
+      "emma-p0": "7519f7aa710e2055f5a2671e929a123e",
+      "emma-p1": "4c3d5d8d2c4afdd5dd752d508530ca86",
+      "emma-p2": "d136cde8e72801ba6ed0a22ee686f52d",
+      "emma-p3": "eb331d7f33932444ecfcb34f8a5da898"
+    }
+  },
+  "trial": {
+    "allocation_id": "sort-six-fable-coordination-20261204T223416Z",
+    "task_id": "sort-six-cubes",
+    "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+    "model": "anthropic/claude-fable-5-2",
+    "reasoning_capture": "summary",
+    "reasoning_effort": "medium",
+    "max_output_tokens": 4096,
+    "limits": {
+      "wall_time_s": null,
+      "model_timeout_s": 90.0,
+      "max_model_calls": null,
+      "max_tool_calls": null,
+      "max_actions": null,
+      "max_images": null,
+      "max_total_tokens": null
+    },
+    "required_cameras": [
+      "overhead",
+      "wrist_left",
+      "wrist_right"
+    ],
+    "require_projection": true,
+    "operator_approvals": []
+  },
+  "tool_contract": [
+    {
+      "name": "guide",
+      "description": "Returns commissioned coordinate conventions and operating guide; no motion.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "ArmArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "contract",
+      "description": "Returns harness tool descriptions and parameter schemas for one operation, or all operations.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "operation": {
+            "anyOf": [
+              {
+                "enum": [
+                  "capabilities",
+                  "observe",
+                  "enable",
+                  "disable",
+                  "plan",
+                  "move",
+                  "nudge_plan",
+                  "nudge_move",
+                  "rotate_plan",
+                  "rotate",
+                  "gripper",
+                  "park",
+                  "stop",
+                  "reset_broker",
+                  "super_reset",
+                  "turn_start",
+                  "turn_end",
+                  "plan_pair",
+                  "gripper_pair"
+                ],
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Operation"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "ContractArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "capabilities",
+      "description": "Returns supported station operations, orientations and camera availability.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "ArmArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "observe",
+      "description": "Returns fresh measured state for one arm; no movement.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "ArmArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "observe_pair",
+      "description": "Returns both arms concurrently; individually timestamped, not an atomic snapshot.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {},
+        "title": "EmptyArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "telemetry",
+      "description": "Returns station diagnostics; availability depends on the bound access profile.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "view": {
+            "default": "simple",
+            "enum": [
+              "simple",
+              "full"
+            ],
+            "title": "View",
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "TelemetryArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "camera",
+      "description": "Returns a JPEG inline with frame ID and receipt time. Sensor exposure time may be unknown.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "camera_id": {
+            "enum": [
+              "overhead",
+              "wrist_left",
+              "wrist_right"
+            ],
+            "title": "Camera Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "camera_id"
+        ],
+        "title": "CameraArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_plan",
+      "description": "Queues absolute Cartesian plan preview; no motion. Pose is fingertip midpoint in wood mm.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "resume_after_pause": {
+            "default": false,
+            "title": "Resume After Pause",
+            "type": "boolean"
+          },
+          "expected_stop_generation": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Expected Stop Generation"
+          },
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "z_mm": {
+            "title": "Z Mm",
+            "type": "number"
+          },
+          "orientation": {
+            "default": "downward",
+            "enum": [
+              "downward",
+              "maintain",
+              "tilted",
+              "matrix"
+            ],
+            "title": "Orientation",
+            "type": "string"
+          },
+          "spin_deg": {
+            "default": 0.0,
+            "title": "Spin Deg",
+            "type": "number"
+          },
+          "tilt_deg": {
+            "anyOf": [
+              {
+                "maximum": 180,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Deg"
+          },
+          "tilt_azimuth_deg": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Azimuth Deg"
+          },
+          "rotation": {
+            "anyOf": [
+              {
+                "items": {
+                  "items": {
+                    "type": "number"
+                  },
+                  "maxItems": 3,
+                  "minItems": 3,
+                  "type": "array"
+                },
+                "maxItems": 3,
+                "minItems": 3,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Rotation"
+          }
+        },
+        "required": [
+          "arm",
+          "x_mm",
+          "y_mm",
+          "z_mm"
+        ],
+        "title": "MoveArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_move",
+      "description": "Queues absolute Cartesian move. Station plans, checks and executes. No separate preview required.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "resume_after_pause": {
+            "default": false,
+            "title": "Resume After Pause",
+            "type": "boolean"
+          },
+          "expected_stop_generation": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Expected Stop Generation"
+          },
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "z_mm": {
+            "title": "Z Mm",
+            "type": "number"
+          },
+          "orientation": {
+            "default": "downward",
+            "enum": [
+              "downward",
+              "maintain",
+              "tilted",
+              "matrix"
+            ],
+            "title": "Orientation",
+            "type": "string"
+          },
+          "spin_deg": {
+            "default": 0.0,
+            "title": "Spin Deg",
+            "type": "number"
+          },
+          "tilt_deg": {
+            "anyOf": [
+              {
+                "maximum": 180,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Deg"
+          },
+          "tilt_azimuth_deg": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Azimuth Deg"
+          },
+          "rotation": {
+            "anyOf": [
+              {
+                "items": {
+                  "items": {
+                    "type": "number"
+                  },
+                  "maxItems": 3,
+                  "minItems": 3,
+                  "type": "array"
+                },
+                "maxItems": 3,
+                "minItems": 3,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Rotation"
+          }
+        },
+        "required": [
+          "arm",
+          "x_mm",
+          "y_mm",
+          "z_mm"
+        ],
+        "title": "MoveArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_go",
+      "description": "Queues preview then guarded move to absolute XYZ. Rejected preview sends no move. Immediate job receipt.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "resume_after_pause": {
+            "default": false,
+            "title": "Resume After Pause",
+            "type": "boolean"
+          },
+          "expected_stop_generation": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Expected Stop Generation"
+          },
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "z_mm": {
+            "title": "Z Mm",
+            "type": "number"
+          },
+          "orientation": {
+            "default": "downward",
+            "enum": [
+              "downward",
+              "maintain",
+              "tilted",
+              "matrix"
+            ],
+            "title": "Orientation",
+            "type": "string"
+          },
+          "spin_deg": {
+            "default": 0.0,
+            "title": "Spin Deg",
+            "type": "number"
+          },
+          "tilt_deg": {
+            "anyOf": [
+              {
+                "maximum": 180,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Deg"
+          },
+          "tilt_azimuth_deg": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Azimuth Deg"
+          },
+          "rotation": {
+            "anyOf": [
+              {
+                "items": {
+                  "items": {
+                    "type": "number"
+                  },
+                  "maxItems": 3,
+                  "minItems": 3,
+                  "type": "array"
+                },
+                "maxItems": 3,
+                "minItems": 3,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Rotation"
+          }
+        },
+        "required": [
+          "arm",
+          "x_mm",
+          "y_mm",
+          "z_mm"
+        ],
+        "title": "MoveArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_nudge_plan",
+      "description": "Queues preview of small translation in measured link6 axes; tool-up is not world-up. No motion.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "forward_mm": {
+            "default": 0,
+            "maximum": 25,
+            "minimum": -25,
+            "title": "Forward Mm",
+            "type": "number"
+          },
+          "right_mm": {
+            "default": 0,
+            "maximum": 25,
+            "minimum": -25,
+            "title": "Right Mm",
+            "type": "number"
+          },
+          "up_mm": {
+            "default": 0,
+            "maximum": 25,
+            "minimum": -25,
+            "title": "Up Mm",
+            "type": "number"
+          },
+          "spin_deg": {
+            "default": 0.0,
+            "title": "Spin Deg",
+            "type": "number"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "NudgeArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_nudge",
+      "description": "Queues preview then small relative movement in measured link6 axes. No automatic pause resume.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "forward_mm": {
+            "default": 0,
+            "maximum": 25,
+            "minimum": -25,
+            "title": "Forward Mm",
+            "type": "number"
+          },
+          "right_mm": {
+            "default": 0,
+            "maximum": 25,
+            "minimum": -25,
+            "title": "Right Mm",
+            "type": "number"
+          },
+          "up_mm": {
+            "default": 0,
+            "maximum": 25,
+            "minimum": -25,
+            "title": "Up Mm",
+            "type": "number"
+          },
+          "spin_deg": {
+            "default": 0.0,
+            "title": "Spin Deg",
+            "type": "number"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "NudgeArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_rotate_plan",
+      "description": "Queues commissioned relative rotation preview around sampled fingertip midpoint; no motion.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "axis": {
+            "enum": [
+              "yaw-left",
+              "yaw-right",
+              "pitch-up",
+              "pitch-down",
+              "roll-positive",
+              "roll-negative"
+            ],
+            "title": "Axis",
+            "type": "string"
+          },
+          "degrees": {
+            "exclusiveMinimum": 0,
+            "maximum": 90,
+            "title": "Degrees",
+            "type": "number"
+          }
+        },
+        "required": [
+          "arm",
+          "axis",
+          "degrees"
+        ],
+        "title": "RotateArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_rotate",
+      "description": "Queues sampled-frame rotation preview then checked move; returns resolved orientation and receipt.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "axis": {
+            "enum": [
+              "yaw-left",
+              "yaw-right",
+              "pitch-up",
+              "pitch-down",
+              "roll-positive",
+              "roll-negative"
+            ],
+            "title": "Axis",
+            "type": "string"
+          },
+          "degrees": {
+            "exclusiveMinimum": 0,
+            "maximum": 90,
+            "title": "Degrees",
+            "type": "number"
+          }
+        },
+        "required": [
+          "arm",
+          "axis",
+          "degrees"
+        ],
+        "title": "RotateArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_gripper",
+      "description": "Queues gripper opening: 0 closed, 1 open. Completion does not prove grasp.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "resume_after_pause": {
+            "default": false,
+            "title": "Resume After Pause",
+            "type": "boolean"
+          },
+          "expected_stop_generation": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Expected Stop Generation"
+          },
+          "opening": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Opening",
+            "type": "number"
+          }
+        },
+        "required": [
+          "arm",
+          "opening"
+        ],
+        "title": "GripArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_park",
+      "description": "Queues checked folding into parking pose. Retains torque; never disables motors.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "resume_after_pause": {
+            "default": false,
+            "title": "Resume After Pause",
+            "type": "boolean"
+          },
+          "expected_stop_generation": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Expected Stop Generation"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "ResumeArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_leave_parking_spot",
+      "description": "Queues preview and guarded departure to explicit absolute target; never enables motors.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "resume_after_pause": {
+            "default": false,
+            "title": "Resume After Pause",
+            "type": "boolean"
+          },
+          "expected_stop_generation": {
+            "anyOf": [
+              {
+                "minimum": 0,
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Expected Stop Generation"
+          },
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "z_mm": {
+            "title": "Z Mm",
+            "type": "number"
+          },
+          "orientation": {
+            "default": "downward",
+            "enum": [
+              "downward",
+              "maintain",
+              "tilted",
+              "matrix"
+            ],
+            "title": "Orientation",
+            "type": "string"
+          },
+          "spin_deg": {
+            "default": 0.0,
+            "title": "Spin Deg",
+            "type": "number"
+          },
+          "tilt_deg": {
+            "anyOf": [
+              {
+                "maximum": 180,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Deg"
+          },
+          "tilt_azimuth_deg": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Tilt Azimuth Deg"
+          },
+          "rotation": {
+            "anyOf": [
+              {
+                "items": {
+                  "items": {
+                    "type": "number"
+                  },
+                  "maxItems": 3,
+                  "minItems": 3,
+                  "type": "array"
+                },
+                "maxItems": 3,
+                "minItems": 3,
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Rotation"
+          }
+        },
+        "required": [
+          "arm",
+          "x_mm",
+          "y_mm",
+          "z_mm"
+        ],
+        "title": "MoveArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_plan_pair",
+      "description": "Queues coordinated two-arm preview. Optional payloads specify registered object bounds; omitted payloads model empty grippers.",
+      "parameters": {
+        "$defs": {
+          "PairPayloads": {
+            "additionalProperties": false,
+            "properties": {
+              "left": {
+                "$ref": "#/$defs/Payload"
+              },
+              "right": {
+                "$ref": "#/$defs/Payload"
+              }
+            },
+            "required": [
+              "left",
+              "right"
+            ],
+            "title": "PairPayloads",
+            "type": "object"
+          },
+          "Payload": {
+            "additionalProperties": false,
+            "properties": {
+              "kind": {
+                "const": "registered_box",
+                "default": "registered_box",
+                "title": "Kind",
+                "type": "string"
+              },
+              "registration_id": {
+                "maxLength": 256,
+                "minLength": 1,
+                "pattern": "\\S",
+                "title": "Registration Id",
+                "type": "string"
+              },
+              "center_link6_m": {
+                "items": {
+                  "maximum": 0.4,
+                  "minimum": -0.4,
+                  "type": "number"
+                },
+                "maxItems": 3,
+                "minItems": 3,
+                "title": "Center Link6 M",
+                "type": "array"
+              },
+              "dimensions_m": {
+                "items": {
+                  "maximum": 0.2,
+                  "minimum": 0.06,
+                  "type": "number"
+                },
+                "maxItems": 3,
+                "minItems": 3,
+                "title": "Dimensions M",
+                "type": "array"
+              },
+              "uncertainty_m": {
+                "maximum": 0.05,
+                "minimum": 0.005,
+                "title": "Uncertainty M",
+                "type": "number"
+              }
+            },
+            "required": [
+              "registration_id",
+              "center_link6_m",
+              "dimensions_m",
+              "uncertainty_m"
+            ],
+            "title": "Payload",
+            "type": "object"
+          },
+          "PoseArgs": {
+            "additionalProperties": false,
+            "properties": {
+              "x_mm": {
+                "title": "X Mm",
+                "type": "number"
+              },
+              "y_mm": {
+                "title": "Y Mm",
+                "type": "number"
+              },
+              "z_mm": {
+                "title": "Z Mm",
+                "type": "number"
+              },
+              "orientation": {
+                "default": "downward",
+                "enum": [
+                  "downward",
+                  "maintain",
+                  "tilted",
+                  "matrix"
+                ],
+                "title": "Orientation",
+                "type": "string"
+              },
+              "spin_deg": {
+                "default": 0.0,
+                "title": "Spin Deg",
+                "type": "number"
+              },
+              "tilt_deg": {
+                "anyOf": [
+                  {
+                    "maximum": 180,
+                    "minimum": 0,
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Tilt Deg"
+              },
+              "tilt_azimuth_deg": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Tilt Azimuth Deg"
+              },
+              "rotation": {
+                "anyOf": [
+                  {
+                    "items": {
+                      "items": {
+                        "type": "number"
+                      },
+                      "maxItems": 3,
+                      "minItems": 3,
+                      "type": "array"
+                    },
+                    "maxItems": 3,
+                    "minItems": 3,
+                    "type": "array"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ],
+                "default": null,
+                "title": "Rotation"
+              }
+            },
+            "required": [
+              "x_mm",
+              "y_mm",
+              "z_mm"
+            ],
+            "title": "PoseArgs",
+            "type": "object"
+          }
+        },
+        "additionalProperties": false,
+        "properties": {
+          "left": {
+            "$ref": "#/$defs/PoseArgs"
+          },
+          "right": {
+            "$ref": "#/$defs/PoseArgs"
+          },
+          "payloads": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/PairPayloads"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null
+          }
+        },
+        "required": [
+          "left",
+          "right"
+        ],
+        "title": "PairPlanArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_stage_pair",
+      "description": "Stages successful pair preview by digest; reserves both arms. Does not execute the trajectory.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "preview_sha256": {
+            "pattern": "^[a-f0-9]{64}$",
+            "title": "Preview Sha256",
+            "type": "string"
+          }
+        },
+        "required": [
+          "preview_sha256"
+        ],
+        "title": "PairStageArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_execute_pair",
+      "description": "Executes returned stage ID using native pair coordination. Reserves both arms until completion.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "stage_id": {
+            "maxLength": 128,
+            "minLength": 1,
+            "pattern": "\\S",
+            "title": "Stage Id",
+            "type": "string"
+          }
+        },
+        "required": [
+          "stage_id"
+        ],
+        "title": "PairExecuteArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_gripper_pair",
+      "description": "Queues both grippers with native coordinated software start; no physical simultaneity or grasp guarantee.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "left": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Left",
+            "type": "number"
+          },
+          "right": {
+            "maximum": 1,
+            "minimum": 0,
+            "title": "Right",
+            "type": "number"
+          }
+        },
+        "required": [
+          "left",
+          "right"
+        ],
+        "title": "PairGripArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "stop",
+      "description": "Requests guarded hold and cancels queued work touching this arm. Does not remove torque.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "ArmArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "stop_pair",
+      "description": "Cancels queued work and requests native coupled stop for both arms.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {},
+        "title": "EmptyArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_enable",
+      "description": "Enables at verified supported folded pose. Requires matching one-use operator approval in trial configuration.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "expected_stop_generation": {
+            "minimum": 0,
+            "title": "Expected Stop Generation",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "arm",
+          "expected_stop_generation"
+        ],
+        "title": "AdminArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_disable",
+      "description": "Removes torque with operator-confirmed physical support and matching configured approval; never parks first.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "expected_stop_generation": {
+            "minimum": 0,
+            "title": "Expected Stop Generation",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "arm",
+          "expected_stop_generation"
+        ],
+        "title": "AdminArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_reset_broker",
+      "description": "Resets proven interrupted disabled session with matching configured approval. Does not enable motors.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "expected_stop_generation": {
+            "minimum": 0,
+            "title": "Expected Stop Generation",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "arm",
+          "expected_stop_generation"
+        ],
+        "title": "AdminArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "submit_super_reset",
+      "description": "Owner reconciliation with matching configured approval; native ownership checks remain authoritative.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "expected_stop_generation": {
+            "minimum": 0,
+            "title": "Expected Stop Generation",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "arm",
+          "expected_stop_generation"
+        ],
+        "title": "AdminArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "turn_start",
+      "description": "Begins station audio turn bookkeeping; no arm motion.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          }
+        },
+        "required": [
+          "arm"
+        ],
+        "title": "ArmArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "turn_end",
+      "description": "Ends station audio bookkeeping; success is a turn claim, not physical scoring.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "arm": {
+            "enum": [
+              "left",
+              "right"
+            ],
+            "title": "Arm",
+            "type": "string"
+          },
+          "success": {
+            "title": "Success",
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "arm",
+          "success"
+        ],
+        "title": "TurnEndArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "project_pixel",
+      "description": "Projects pixel from returned overhead frame onto chosen wood Z plane in mm; no target selection.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "frame_id": {
+            "maxLength": 2048,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "title": "Frame Id",
+            "type": "string"
+          },
+          "x_pixel": {
+            "exclusiveMaximum": 8192,
+            "minimum": 0,
+            "title": "X Pixel",
+            "type": "number"
+          },
+          "y_pixel": {
+            "exclusiveMaximum": 8192,
+            "minimum": 0,
+            "title": "Y Pixel",
+            "type": "number"
+          },
+          "height_mm": {
+            "maximum": 500,
+            "minimum": 0,
+            "title": "Height Mm",
+            "type": "number"
+          }
+        },
+        "required": [
+          "frame_id",
+          "x_pixel",
+          "y_pixel",
+          "height_mm"
+        ],
+        "title": "ProjectArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "project_point",
+      "description": "Projects chosen wood XYZ into returned overhead frame. Requires commissioned geometry helper.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "frame_id": {
+            "maxLength": 2048,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "title": "Frame Id",
+            "type": "string"
+          },
+          "x_mm": {
+            "title": "X Mm",
+            "type": "number"
+          },
+          "y_mm": {
+            "title": "Y Mm",
+            "type": "number"
+          },
+          "z_mm": {
+            "maximum": 500,
+            "minimum": 0,
+            "title": "Z Mm",
+            "type": "number"
+          }
+        },
+        "required": [
+          "frame_id",
+          "x_mm",
+          "y_mm",
+          "z_mm"
+        ],
+        "title": "ProjectPointArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "annotate",
+      "description": "Returns overhead image with crosshair at chosen pixel; no detection or motion.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "frame_id": {
+            "maxLength": 2048,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9_-]+$",
+            "title": "Frame Id",
+            "type": "string"
+          },
+          "x_pixel": {
+            "exclusiveMaximum": 8192,
+            "minimum": 0,
+            "title": "X Pixel",
+            "type": "number"
+          },
+          "y_pixel": {
+            "exclusiveMaximum": 8192,
+            "minimum": 0,
+            "title": "Y Pixel",
+            "type": "number"
+          }
+        },
+        "required": [
+          "frame_id",
+          "x_pixel",
+          "y_pixel"
+        ],
+        "title": "AnnotateArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "wait_events",
+      "description": "Returns pending completion events immediately, or waits up to timeout_s for events.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "timeout_s": {
+            "default": 10.0,
+            "maximum": 30,
+            "minimum": 0,
+            "title": "Timeout S",
+            "type": "number"
+          }
+        },
+        "title": "WaitArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "finish",
+      "description": "Closes the run and records a summary claim. Rejected while jobs or undelivered events remain; physical success is unscored.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "summary": {
+            "maxLength": 2000,
+            "minLength": 1,
+            "title": "Summary",
+            "type": "string"
+          }
+        },
+        "required": [
+          "summary"
+        ],
+        "title": "FinishArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "groupchat_send",
+      "description": "Sends a message to the shared room of agents across stations. Sender and run identity are fixed by the harness. Identical retries with the same request_id are deduplicated.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "message": {
+            "maxLength": 4000,
+            "minLength": 1,
+            "title": "Message",
+            "type": "string"
+          },
+          "request_id": {
+            "anyOf": [
+              {
+                "pattern": "^[A-Za-z0-9_.:-]{1,128}$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Request Id"
+          }
+        },
+        "required": [
+          "message"
+        ],
+        "title": "GroupchatSendArgs",
+        "type": "object"
+      }
+    },
+    {
+      "name": "groupchat_read",
+      "description": "Returns the most recent count messages (default 20, range 1–100), oldest first. Reads do not consume messages or modify controller permissions.",
+      "parameters": {
+        "additionalProperties": false,
+        "properties": {
+          "count": {
+            "default": 20,
+            "maximum": 100,
+            "minimum": 1,
+            "title": "Count",
+            "type": "integer"
+          }
+        },
+        "title": "GroupchatReadArgs",
+        "type": "object"
+      }
+    }
+  ],
+  "system_prompt": "The supplied tools operate the left and right arms of one station.\nPositions are fingertip-midpoint targets in millimetres in the calibrated wood frame.\nThe guide and contract tools return interface documentation; capabilities returns supported operations.\nObservations and images are returned by tools; they are not included in the initial context.\nA job receipt reports submission, not movement completion.\nOne response can contain multiple tool calls. Independent reads run concurrently. Submitted\njobs touching the same arm run in listed order; each depends on its pending predecessors.\nIf a predecessor fails or is stopped, dependent queued jobs are cancelled.\nCameras in the same response as a submission do not wait for its completion.\nIndividual arm actions share one station motion slot; a native coordinated pair job reserves both\narms and may move them together if supported. Inference continues after submission receipts.\nCompletion events arrive at the next model-request boundary or through wait_events.\nAbsolute submit_move already plans and checks its route; submit_plan is an optional preview.\nsubmit_go combines explicit preview with checked move in one job.\nRelative link6 forward/right/up are measured tool axes, distinct from wood-frame axes.\nThe harness does not automatically retry motion or resume a paused arm.\nOperator actions and explicit resume are rejected without matching one-use approvals in trial\nconfiguration, bound to the stop generation. The tools cannot create approvals, change limits,\nexecute arbitrary code, or control another station's arms.\nfinish is rejected while jobs or undelivered completion events remain; it records a summary claim.\ngroupchat_send and groupchat_read access one shared room. Chat messages enter context through\ngroupchat_read responses; they are not automatically pushed. Sending chat does not change\ncontroller permissions. Message sender IDs are assigned by the service.\n",
+  "contract_sha256": "0fb08cfc4feee9b7efba263db685bbcd3f353f2ee172c507fdb114c5d6dbcd14",
+  "prompt_sha256": "1439d6532c10a8d34ab635fd64b22626f7dd6bfbd005aa208ab07fc5f33bab84",
+  "execution_policy": "immediate-receipt-v2; station_serial+native_pair; multi-call; ordered-dependencies; no-replay; no-compaction"
+}

@@ -1,0 +1,7 @@
+{
+  "task_success": true,
+  "source": "User confirmation in conversation",
+  "exact_user_statement": "no it was succesful",
+  "scope": "Shared six-cube sorting experiment across all three stations",
+  "original_harness_physical_success": "unscored"
+}

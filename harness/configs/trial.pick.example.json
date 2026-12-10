@@ -1,0 +1,19 @@
+{
+  "task_id": "pick-block",
+  "prompt": "Pick up the block and hold it clear of the table for at least two seconds. Use the overhead camera to verify the result.",
+  "model": "openai/REPLACE_WITH_MODEL_ID",
+  "reasoning_capture": "summary",
+  "reasoning_effort": "medium",
+  "max_output_tokens": 4096,
+  "required_cameras": ["overhead"],
+  "require_projection": false,
+  "limits": {
+    "wall_time_s": null,
+    "model_timeout_s": 90.0,
+    "max_model_calls": 100,
+    "max_tool_calls": 200,
+    "max_actions": 60,
+    "max_images": 40,
+    "max_total_tokens": null
+  }
+}

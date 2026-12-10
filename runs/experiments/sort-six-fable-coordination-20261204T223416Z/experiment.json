@@ -1,0 +1,43 @@
+{
+  "experiment_id": "sort-six-fable-coordination-20261204T223416Z",
+  "task_id": "sort-six-cubes",
+  "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+  "model": "anthropic/claude-fable-5-2",
+  "reasoning_effort": "medium",
+  "station_count": 3,
+  "station_ids": [
+    "emma-p0",
+    "emma-p1",
+    "emma-p2"
+  ],
+  "start_utc": "2026-12-04T22:35:40.023689+00:00",
+  "end_utc": "2026-12-04T23:00:06.280759+00:00",
+  "wall_seconds": 1466.25707,
+  "task_success": true,
+  "completed_physical_actions": 187,
+  "model_calls": 435,
+  "tool_calls": 907,
+  "cumulative_tokens": 45913125,
+  "chat_messages": 40,
+  "video_file": "media/sort-six-fable-coordination-20261204T223416Z/agents-active-30x.mp4",
+  "timing_file": "timing/sort-six-fable-coordination-20261204T223416Z/alignment.json",
+  "outcome_notes": "The user confirmed the six-cube sorting task was successful. The exported success label is a user-provided outcome annotation; original harness physical_success remains unscored. Station traces preserve agent claims and action receipts.",
+  "physical_success_source": "User confirmation during export",
+  "stations": [
+    {
+      "station_id": "emma-p0",
+      "run_id": "20261204T223540Z-55fee07ff376",
+      "application_version": "0.3.0"
+    },
+    {
+      "station_id": "emma-p1",
+      "run_id": "20261204T223540Z-1d371733d24b",
+      "application_version": "0.3.0"
+    },
+    {
+      "station_id": "emma-p2",
+      "run_id": "20261204T223540Z-61c21ddb2264",
+      "application_version": "0.3.0"
+    }
+  ]
+}

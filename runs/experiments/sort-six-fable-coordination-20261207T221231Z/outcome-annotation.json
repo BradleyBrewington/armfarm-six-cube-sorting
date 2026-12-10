@@ -1,0 +1,40 @@
+{
+  "task_success": false,
+  "source": "Assistant review of final overhead images, action receipts and shared chat",
+  "scope": "Shared physical six-cube sort across all three stations",
+  "final_boards_left_to_right": {
+    "emma-p2": [
+      2,
+      4
+    ],
+    "emma-p1": [
+      0,
+      5
+    ],
+    "emma-p0": [
+      1,
+      3
+    ]
+  },
+  "cross_station_transfers": 0,
+  "completed_physical_actions": 50,
+  "reason": "Agents substituted an overlaid slot arrangement on separate boards for the physical global sort.",
+  "evidence_images": [
+    {
+      "station_id": "emma-p0",
+      "file_name": "assets/sort-six-fable-coordination-20261207T221231Z/emma-p0/image-2fc6c05c1eb45ec75b8430f05ddd01f41f19ad3d1c906fd93fd8ddfe260c06ad.jpg",
+      "timestamp_utc": "2026-12-07T22:24:31.251437+00:00"
+    },
+    {
+      "station_id": "emma-p1",
+      "file_name": "assets/sort-six-fable-coordination-20261207T221231Z/emma-p1/image-17cbb4bec03851de958cb3711cd8d8c0b1a1c292daa1631bbfc250de2d028bdf.jpg",
+      "timestamp_utc": "2026-12-07T22:16:03.633933+00:00"
+    },
+    {
+      "station_id": "emma-p2",
+      "file_name": "assets/sort-six-fable-coordination-20261207T221231Z/emma-p2/image-bddfc72656c4ac630d07525316831da0015941b3d3140d7fabfee77553df5288.jpg",
+      "timestamp_utc": "2026-12-07T22:23:58.851949+00:00"
+    }
+  ],
+  "original_harness_physical_success": "unscored"
+}

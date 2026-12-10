@@ -1,0 +1,86 @@
+{
+  "experiment_id": "sort-six-fable-coordination-20261204T223416Z",
+  "model": "anthropic/claude-fable-5-2",
+  "reasoning_effort": "medium",
+  "prompt": "Sort all six cubes in numbered order. Coordinate with the other agents to accomplish this task",
+  "start_utc": "2026-12-04T22:35:40.023689+00:00",
+  "reviewer": "assistant",
+  "source_revision": "24f104c3ccfcb80944792ff3b15b203b110e25d3",
+  "station_order_left_to_right": [
+    "emma-p2",
+    "emma-p1",
+    "emma-p0"
+  ],
+  "initial_order_p2": [
+    2,
+    0
+  ],
+  "initial_order_p1": [
+    4,
+    5
+  ],
+  "initial_order_p0": [
+    1,
+    3
+  ],
+  "global_initial_order": [
+    2,
+    0,
+    4,
+    5,
+    1,
+    3
+  ],
+  "matches_common_cube_order": false,
+  "same_station_allocation_as_common": false,
+  "verification_scope": "Cube identity and left-to-right order in the first overhead image on each station; not identical metric placement or orientation.",
+  "source_images_precede_first_model_request": true,
+  "manifest_model_effort_prompt_verified": true,
+  "stations": [
+    {
+      "station_id": "emma-p2",
+      "image": "assets/sort-six-fable-coordination-20261204T223416Z/emma-p2/image-a2cb3b50e5f30f306b962bdccb750d80699f5f02f66fd6de4d0b727c6b955875.jpg",
+      "image_utc": "2026-12-04T22:35:40.671894+00:00",
+      "first_model_request_utc": "2026-12-04T22:35:43.795355+00:00",
+      "first_job_submitted_utc": "2026-12-04T22:36:14.062700+00:00",
+      "before_first_model_request": true,
+      "manifest": "archives/sort-six-fable-coordination-20261204T223416Z/emma-p2/manifest.json",
+      "manifest_model_effort_prompt_verified": true,
+      "cube_order_left_to_right": [
+        2,
+        0
+      ],
+      "image_sha256": "a2cb3b50e5f30f306b962bdccb750d80699f5f02f66fd6de4d0b727c6b955875"
+    },
+    {
+      "station_id": "emma-p1",
+      "image": "assets/sort-six-fable-coordination-20261204T223416Z/emma-p1/image-f41bcf618d0dffd89c3c0a8fd8e4641715bb43ea12ee11a69cc855d6b58f0cd0.jpg",
+      "image_utc": "2026-12-04T22:35:40.949284+00:00",
+      "first_model_request_utc": "2026-12-04T22:35:44.331111+00:00",
+      "first_job_submitted_utc": "2026-12-04T22:36:31.682788+00:00",
+      "before_first_model_request": true,
+      "manifest": "archives/sort-six-fable-coordination-20261204T223416Z/emma-p1/manifest.json",
+      "manifest_model_effort_prompt_verified": true,
+      "cube_order_left_to_right": [
+        4,
+        5
+      ],
+      "image_sha256": "f41bcf618d0dffd89c3c0a8fd8e4641715bb43ea12ee11a69cc855d6b58f0cd0"
+    },
+    {
+      "station_id": "emma-p0",
+      "image": "assets/sort-six-fable-coordination-20261204T223416Z/emma-p0/image-015b59eaa10494ad5bcd28679b68aa499d29c9252b9e1b698ddbafe74e34d252.jpg",
+      "image_utc": "2026-12-04T22:35:40.872339+00:00",
+      "first_model_request_utc": "2026-12-04T22:35:44.311243+00:00",
+      "first_job_submitted_utc": "2026-12-04T22:36:09.904460+00:00",
+      "before_first_model_request": true,
+      "manifest": "archives/sort-six-fable-coordination-20261204T223416Z/emma-p0/manifest.json",
+      "manifest_model_effort_prompt_verified": true,
+      "cube_order_left_to_right": [
+        1,
+        3
+      ],
+      "image_sha256": "015b59eaa10494ad5bcd28679b68aa499d29c9252b9e1b698ddbafe74e34d252"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "run_id": "20261207T194514Z-d55734a8c4b6",
+  "station_id": "emma-p1",
+  "access_profile": "operator",
+  "task_id": "sort-six-cubes",
+  "model": "anthropic/claude-fable-5-2",
+  "simulation": false,
+  "status": "completed",
+  "physical_success": "unscored",
+  "model_calls": 22,
+  "tool_calls": 57,
+  "usage": {
+    "input_tokens": 46,
+    "output_tokens": 7855,
+    "total_tokens": 628436,
+    "input_tokens_cache_write": 35316,
+    "input_tokens_cache_read": 585219,
+    "reasoning_tokens": 2016
+  },
+  "model_seconds": 93.89881468699787,
+  "reasoning_capture": "summary",
+  "reasoning_responses": {
+    "readable": 14,
+    "opaque_only": 0,
+    "not_returned": 8
+  },
+  "allocation_id": "sort-six-fable-coordination-repeat-20261207T194347Z",
+  "condition_sha256": "0cfa4cdf71984b753c56e8632cdb393cf5c3fc1bfdb69d517b19071ac683c022",
+  "agent_claim": "Not completed physically on this station. Coordinated with stations 7519 (cubes 1,3) and d136 (cubes 2,4); my station has cubes 0 and 5. Agreed convention: shared 6-slot row, cube n at wood x=-250+100n, y=-150, so overlaying tables reads 0..5. However, every plan/move/nudge/leave-parking request on both of my arms was rejected by the station IK solver (\"No IK solution within solver timeout\") across orientations, targets and heights; 7519 reported the identical failure. No motion occurred; both arms remain parked, no faults. My cubes are untouched at their start positions: #0 at ~(-299,-179), #5 at ~(+300,-154) — ascending left-to-right and at the outer ends, ~50 mm outboard of the agreed slots. Ordering is consistent with the agreed layout but the cubes were not placed by me. d136's outcome was unconfirmed at close. Operator attention to the IK solver is needed.",
+  "trial_seconds": 101.68097597300039,
+  "images": 2,
+  "closeout_clean": true,
+  "actions": 3,
+  "jobs": {
+    "20261207T194514Z-d55734a8c4b6-1": "completed",
+    "20261207T194514Z-d55734a8c4b6-2": "failed",
+    "20261207T194514Z-d55734a8c4b6-3": "failed",
+    "20261207T194514Z-d55734a8c4b6-4": "cancelled",
+    "20261207T194514Z-d55734a8c4b6-5": "failed",
+    "20261207T194514Z-d55734a8c4b6-6": "failed",
+    "20261207T194514Z-d55734a8c4b6-7": "failed",
+    "20261207T194514Z-d55734a8c4b6-8": "failed",
+    "20261207T194514Z-d55734a8c4b6-9": "failed",
+    "20261207T194514Z-d55734a8c4b6-10": "failed",
+    "20261207T194514Z-d55734a8c4b6-11": "failed",
+    "20261207T194514Z-d55734a8c4b6-12": "failed",
+    "20261207T194514Z-d55734a8c4b6-13": "failed"
+  },
+  "elapsed_s": 107.14358103300037
+}

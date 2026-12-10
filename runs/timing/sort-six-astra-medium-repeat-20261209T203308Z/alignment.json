@@ -1,0 +1,35 @@
+{
+  "run_start_utc": "2026-12-09T21:18:48.738455+00:00",
+  "run_end_utc": "2026-12-09T21:39:37.365923+00:00",
+  "active_wall_seconds": 1248.627468,
+  "source_start_frame_inclusive": 145,
+  "source_end_frame_exclusive": 1384,
+  "frames": 1239,
+  "playback_fps": 30,
+  "speed_multiplier": 30,
+  "capture_interval_s": 1,
+  "video_duration_s": 41.3,
+  "timestamp_meaning": "HTTP request and receipt, not sensor exposure",
+  "trim_policy": "Only frames fully inside the earliest station journal start and latest station closeout. Source is the timestamped, SHA-256-verified JPEG sequence; only in-interval frames were encoded.",
+  "source_frame_hashes_sha256": "33da1f7532d16fd9338e47e35377aba5cbc9673fb17c490a6c0518837b7e17ea",
+  "cropped_video_sha256": "7c1544dc5039ea4ce68e00dd86b25b6793fcb083825da8103b855c6e42d24bf8",
+  "video_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_frames": "1239"
+      }
+    ],
+    "format": {
+      "duration": "41.300000",
+      "size": "38655238"
+    }
+  },
+  "capture_quality_file": "timing/sort-six-astra-medium-repeat-20261209T203308Z/capture-quality.json",
+  "speed_multiplier_is_nominal": true
+}

@@ -1,0 +1,59 @@
+{
+  "all_recorded_frames_within_active_interval_included": true,
+  "failed_camera_fetches": [],
+  "receipt_gaps_over_2s": [
+    {
+      "previous_received_utc": "2026-12-09T18:09:54.915360+00:00",
+      "next_received_utc": "2026-12-09T18:09:57.342252+00:00",
+      "seconds": 2.426892
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:11:14.430404+00:00",
+      "next_received_utc": "2026-12-09T18:11:19.502320+00:00",
+      "seconds": 5.071916
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:11:57.589315+00:00",
+      "next_received_utc": "2026-12-09T18:12:00.217561+00:00",
+      "seconds": 2.628246
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:12:56.302858+00:00",
+      "next_received_utc": "2026-12-09T18:13:01.345730+00:00",
+      "seconds": 5.042872
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:13:11.429988+00:00",
+      "next_received_utc": "2026-12-09T18:13:14.290675+00:00",
+      "seconds": 2.860687
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:14:43.394919+00:00",
+      "next_received_utc": "2026-12-09T18:14:48.484742+00:00",
+      "seconds": 5.089823
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:16:07.566171+00:00",
+      "next_received_utc": "2026-12-09T18:16:10.281265+00:00",
+      "seconds": 2.715094
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:16:27.357181+00:00",
+      "next_received_utc": "2026-12-09T18:16:32.419031+00:00",
+      "seconds": 5.06185
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:18:10.496135+00:00",
+      "next_received_utc": "2026-12-09T18:18:13.158813+00:00",
+      "seconds": 2.662678
+    },
+    {
+      "previous_received_utc": "2026-12-09T18:19:55.266965+00:00",
+      "next_received_utc": "2026-12-09T18:20:01.233966+00:00",
+      "seconds": 5.967001
+    }
+  ],
+  "nominal_sample_interval_s": 1,
+  "playback_fps": 30,
+  "playback_speed_note": "30 captured frames per video second; actual wall-clock speed varies where capture was delayed. No synthesized replacement frames."
+}

@@ -1,0 +1,33 @@
+{
+  "run_start_utc": "2026-12-04T23:42:42.065319+00:00",
+  "run_end_utc": "2026-12-04T23:51:03.991252+00:00",
+  "active_wall_seconds": 501.925933,
+  "source_start_frame_inclusive": 248,
+  "source_end_frame_exclusive": 750,
+  "frames": 502,
+  "playback_fps": 30,
+  "speed_multiplier": 30,
+  "capture_interval_s": 1,
+  "video_duration_s": 16.733333,
+  "timestamp_meaning": "HTTP request and receipt, not sensor exposure",
+  "trim_policy": "Only frames fully inside the earliest station journal start and latest station closeout. Source is the finalized camera MP4, re-encoded after frame-accurate trim.",
+  "source_video_sha256": "4609776c8c9ac0ef852fbe9a74ecfabd2b247ffd4d2e44639baf9d6e0d49c61d",
+  "cropped_video_sha256": "6f8c98cab12a1810fd541442765db3e07637b6900c64ea7ce9f353eabe80889a",
+  "video_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "nb_frames": "502"
+      }
+    ],
+    "format": {
+      "duration": "16.733333",
+      "size": "12819320"
+    }
+  }
+}

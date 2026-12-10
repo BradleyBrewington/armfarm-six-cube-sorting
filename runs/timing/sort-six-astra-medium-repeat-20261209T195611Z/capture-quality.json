@@ -1,0 +1,105 @@
+{
+  "all_recorded_frames_within_active_interval_included": true,
+  "failed_camera_fetches": [
+    {
+      "request_utc": "2026-12-09T20:08:06.060243+00:00",
+      "elapsed_seconds": 361.2246543369838,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "request_utc": "2026-12-09T20:08:11.068029+00:00",
+      "elapsed_seconds": 366.2324438439973,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "request_utc": "2026-12-09T20:08:16.073646+00:00",
+      "elapsed_seconds": 371.2380621180055,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "request_utc": "2026-12-09T20:22:35.052942+00:00",
+      "elapsed_seconds": 1230.2173522619996,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "request_utc": "2026-12-09T20:22:40.063819+00:00",
+      "elapsed_seconds": 1235.2282346260035,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "request_utc": "2026-12-09T20:22:45.075780+00:00",
+      "elapsed_seconds": 1240.240195905004,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ],
+  "receipt_gaps_over_2s": [
+    {
+      "previous_received_utc": "2026-12-09T20:08:05.139215+00:00",
+      "next_received_utc": "2026-12-09T20:08:21.671675+00:00",
+      "seconds": 16.53246
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:09:17.197044+00:00",
+      "next_received_utc": "2026-12-09T20:09:22.238815+00:00",
+      "seconds": 5.041771
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:10:21.347373+00:00",
+      "next_received_utc": "2026-12-09T20:10:23.964102+00:00",
+      "seconds": 2.616729
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:10:43.032995+00:00",
+      "next_received_utc": "2026-12-09T20:10:46.330201+00:00",
+      "seconds": 3.297206
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:11:00.406169+00:00",
+      "next_received_utc": "2026-12-09T20:11:05.523190+00:00",
+      "seconds": 5.117021
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:11:37.604456+00:00",
+      "next_received_utc": "2026-12-09T20:11:42.761679+00:00",
+      "seconds": 5.157223
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:12:23.854312+00:00",
+      "next_received_utc": "2026-12-09T20:12:26.553319+00:00",
+      "seconds": 2.699007
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:12:42.643228+00:00",
+      "next_received_utc": "2026-12-09T20:12:47.661576+00:00",
+      "seconds": 5.018348
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:13:29.743661+00:00",
+      "next_received_utc": "2026-12-09T20:13:35.754065+00:00",
+      "seconds": 6.010404
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:15:46.838695+00:00",
+      "next_received_utc": "2026-12-09T20:15:51.905292+00:00",
+      "seconds": 5.066597
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:21:23.011869+00:00",
+      "next_received_utc": "2026-12-09T20:21:28.047008+00:00",
+      "seconds": 5.035139
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:22:34.124681+00:00",
+      "next_received_utc": "2026-12-09T20:22:51.662246+00:00",
+      "seconds": 17.537565
+    },
+    {
+      "previous_received_utc": "2026-12-09T20:24:31.754352+00:00",
+      "next_received_utc": "2026-12-09T20:24:36.786007+00:00",
+      "seconds": 5.031655
+    }
+  ],
+  "nominal_sample_interval_s": 1,
+  "playback_fps": 30,
+  "playback_speed_note": "30 captured frames per video second; actual wall-clock speed varies where capture was delayed. No synthesized replacement frames."
+}

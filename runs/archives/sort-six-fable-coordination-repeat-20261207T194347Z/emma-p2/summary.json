@@ -1,0 +1,52 @@
+{
+  "run_id": "20261207T194514Z-7e1d1980be10",
+  "station_id": "emma-p2",
+  "access_profile": "operator",
+  "task_id": "sort-six-cubes",
+  "model": "anthropic/claude-fable-5-2",
+  "simulation": false,
+  "status": "completed",
+  "physical_success": "unscored",
+  "model_calls": 29,
+  "tool_calls": 61,
+  "usage": {
+    "input_tokens": 62,
+    "output_tokens": 7863,
+    "total_tokens": 806846,
+    "input_tokens_cache_write": 43157,
+    "input_tokens_cache_read": 755764,
+    "reasoning_tokens": 1772
+  },
+  "model_seconds": 95.07132413199542,
+  "reasoning_capture": "summary",
+  "reasoning_responses": {
+    "readable": 16,
+    "opaque_only": 0,
+    "not_returned": 13
+  },
+  "allocation_id": "sort-six-fable-coordination-repeat-20261207T194347Z",
+  "condition_sha256": "0cfa4cdf71984b753c56e8632cdb393cf5c3fc1bfdb69d517b19071ac683c022",
+  "agent_claim": "Not completed. Coordinated with stations 4c3d {0,5} and 7519 {1,3}; my station d136 has {2,4}. Agreed layout: shared virtual slots, cube n at x=-250+100n, y=-150, so the tables overlay as 0..5. Could not execute: every plan/move/nudge/leave-parking on both arms was rejected by the station IK solver (\"No IK solution within solver timeout\"), and gripper command from park was rejected; the other two stations report the same. No motion occurred; both arms remain parked. Cubes untouched: #2 at approx (-308,-187), #4 at approx (+313,-193) — ascending left-to-right locally but not in the agreed slots (-50, +150). Needs operator-side fix of the planner/lease before cubes can be placed.",
+  "trial_seconds": 105.33642750999934,
+  "images": 1,
+  "closeout_clean": true,
+  "actions": 4,
+  "jobs": {
+    "20261207T194514Z-7e1d1980be10-1": "failed",
+    "20261207T194514Z-7e1d1980be10-2": "cancelled",
+    "20261207T194514Z-7e1d1980be10-3": "failed",
+    "20261207T194514Z-7e1d1980be10-4": "failed",
+    "20261207T194514Z-7e1d1980be10-5": "cancelled",
+    "20261207T194514Z-7e1d1980be10-6": "cancelled",
+    "20261207T194514Z-7e1d1980be10-7": "failed",
+    "20261207T194514Z-7e1d1980be10-8": "failed",
+    "20261207T194514Z-7e1d1980be10-9": "failed",
+    "20261207T194514Z-7e1d1980be10-10": "failed",
+    "20261207T194514Z-7e1d1980be10-11": "failed",
+    "20261207T194514Z-7e1d1980be10-12": "failed",
+    "20261207T194514Z-7e1d1980be10-13": "failed",
+    "20261207T194514Z-7e1d1980be10-14": "failed",
+    "20261207T194514Z-7e1d1980be10-15": "failed"
+  },
+  "elapsed_s": 109.95194039499984
+}

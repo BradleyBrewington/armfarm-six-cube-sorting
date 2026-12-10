@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "station_id": "emma-p2",
+  "backend": "protected",
+  "motion_mode": "station_serial",
+  "external_watchdog_confirmed": false,
+  "endpoints": {
+    "left": {"transport": "unix", "socket_path": "/run/armfarm-access/left/control.sock"},
+    "right": {"transport": "unix", "socket_path": "/run/armfarm-access/right/control.sock"}
+  },
+  "rpc_timeout_s": 210.0,
+  "read_timeout_s": 15.0,
+  "max_observation_age_s": 2.0
+}

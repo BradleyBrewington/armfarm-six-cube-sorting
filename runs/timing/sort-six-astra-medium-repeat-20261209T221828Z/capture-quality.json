@@ -1,0 +1,50 @@
+{
+  "all_recorded_frames_within_active_interval_included": true,
+  "failed_camera_fetches": [
+    {
+      "request_utc": "2026-12-09T22:44:33.776794+00:00",
+      "elapsed_seconds": 808.98435896702,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "request_utc": "2026-12-09T22:44:38.789237+00:00",
+      "elapsed_seconds": 813.9968058610102,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    },
+    {
+      "request_utc": "2026-12-09T22:44:43.801007+00:00",
+      "elapsed_seconds": 819.0085761950177,
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ],
+  "receipt_gaps_over_2s": [
+    {
+      "previous_received_utc": "2026-12-09T22:34:36.913810+00:00",
+      "next_received_utc": "2026-12-09T22:34:42.333116+00:00",
+      "seconds": 5.419306
+    },
+    {
+      "previous_received_utc": "2026-12-09T22:43:17.497038+00:00",
+      "next_received_utc": "2026-12-09T22:43:23.486139+00:00",
+      "seconds": 5.989101
+    },
+    {
+      "previous_received_utc": "2026-12-09T22:43:37.559361+00:00",
+      "next_received_utc": "2026-12-09T22:43:42.772351+00:00",
+      "seconds": 5.21299
+    },
+    {
+      "previous_received_utc": "2026-12-09T22:44:32.851177+00:00",
+      "next_received_utc": "2026-12-09T22:44:49.432200+00:00",
+      "seconds": 16.581023
+    },
+    {
+      "previous_received_utc": "2026-12-09T22:45:05.883029+00:00",
+      "next_received_utc": "2026-12-09T22:45:11.890361+00:00",
+      "seconds": 6.007332
+    }
+  ],
+  "nominal_sample_interval_s": 1,
+  "playback_fps": 30,
+  "playback_speed_note": "30 captured frames per video second; actual wall-clock speed varies where capture was delayed. No synthesized replacement frames."
+}

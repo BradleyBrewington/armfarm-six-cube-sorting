@@ -1,0 +1,19 @@
+services:
+  bench:
+    image: ${BENCH_IMAGE:?Set BENCH_IMAGE to a tested image digest}
+    user: "${BENCH_UID:-10001}:${BENCH_GID:-10001}"
+    read_only: true
+    init: true
+    restart: "no"
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,size=256m,mode=1777
+    env_file:
+      - ${BENCH_PROVIDER_ENV:-/etc/armfarm-bench/provider.env}
+    volumes:
+      - /etc/armfarm-bench:/config:ro
+      - /run/armfarm-bench-access:/run/armfarm-access:ro
+      - /var/lib/armfarm-bench:/data:rw
+    command: ["doctor", "--station", "/config/station.json", "--trial", "/config/trial.json"]
+    stop_grace_period: 60s

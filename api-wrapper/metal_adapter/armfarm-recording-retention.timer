@@ -1,0 +1,11 @@
+[Unit]
+Description=Check Emma recording storage every minute
+
+[Timer]
+OnCalendar=*-*-* *:*:00
+Persistent=true
+AccuracySec=5s
+Unit=armfarm-recording-retention.service
+
+[Install]
+WantedBy=timers.target

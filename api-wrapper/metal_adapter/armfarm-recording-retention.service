@@ -1,0 +1,14 @@
+[Unit]
+Description=Reclaim disk space from the oldest completed Emma recordings
+
+[Service]
+Type=oneshot
+WorkingDirectory=@SOURCE@
+ExecStart=/usr/bin/python3 -m monitor.recording_retention
+UMask=0077
+Nice=10
+IOSchedulingClass=idle
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/metal-recordings %h/.config/armfarm %h/.local/state/armfarm

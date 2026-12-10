@@ -1,0 +1,36 @@
+{
+  "run_id": "20261207T221458Z-c0f4f76af96e",
+  "station_id": "emma-p1",
+  "access_profile": "operator",
+  "task_id": "sort-six-cubes",
+  "model": "anthropic/claude-fable-5-2",
+  "simulation": false,
+  "status": "completed",
+  "physical_success": "unscored",
+  "model_calls": 28,
+  "tool_calls": 42,
+  "usage": {
+    "input_tokens": 58,
+    "output_tokens": 4823,
+    "total_tokens": 731715,
+    "input_tokens_cache_write": 27316,
+    "input_tokens_cache_read": 699518,
+    "reasoning_tokens": 1204
+  },
+  "model_seconds": 67.62678471400432,
+  "reasoning_capture": "summary",
+  "reasoning_responses": {
+    "readable": 11,
+    "opaque_only": 0,
+    "not_returned": 17
+  },
+  "allocation_id": "sort-six-fable-coordination-20261207T221231Z",
+  "condition_sha256": "0cfa4cdf71984b753c56e8632cdb393cf5c3fc1bfdb69d517b19071ac683c022",
+  "agent_claim": "Station 4c3d holds cubes #0 and #5. Agreed with stations 7519 (#1,#3) and d136 (#2,#4) via chat on an overlaid six-slot convention (slot n at wood x = -300 + 120n mm, ascending left-to-right), since cubes cannot cross stations. My cubes were already in their slots (#0 at x≈-302, #5 at x≈+307 by overhead projection, calibration not physically validated), so I made no arm motions; both arms remain parked. The other two stations said they were moving their cubes into slots but had not posted completion/verification when I closed, and 7519 may have used a 150mm pitch (order still correct). I cannot confirm their final state.",
+  "trial_seconds": 72.11849289900056,
+  "images": 2,
+  "closeout_clean": true,
+  "actions": 0,
+  "jobs": {},
+  "elapsed_s": 77.23124780500075
+}

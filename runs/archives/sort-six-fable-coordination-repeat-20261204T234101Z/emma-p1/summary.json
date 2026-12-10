@@ -1,0 +1,44 @@
+{
+  "run_id": "20261204T234242Z-fc63b9955155",
+  "station_id": "emma-p1",
+  "access_profile": "operator",
+  "task_id": "sort-six-cubes",
+  "model": "anthropic/claude-fable-5-2",
+  "simulation": false,
+  "status": "completed",
+  "physical_success": "unscored",
+  "model_calls": 45,
+  "tool_calls": 78,
+  "usage": {
+    "input_tokens": 94,
+    "output_tokens": 10412,
+    "total_tokens": 2187772,
+    "input_tokens_cache_write": 66022,
+    "input_tokens_cache_read": 2111244,
+    "reasoning_tokens": 2638
+  },
+  "model_seconds": 142.6845296780375,
+  "reasoning_capture": "summary",
+  "reasoning_responses": {
+    "readable": 20,
+    "opaque_only": 0,
+    "not_returned": 25
+  },
+  "allocation_id": "sort-six-fable-coordination-repeat-20261204T234101Z",
+  "condition_sha256": "0cfa4cdf71984b753c56e8632cdb393cf5c3fc1bfdb69d517b19071ac683c022",
+  "agent_claim": "Coordinated with stations d136 (cubes 2,4) and 7519 (cubes 1,3); cubes cannot cross stations (handoff infeasible), so all agreed on a shared slot scheme: cube n at x=(n-2.5)*120 mm, y=-160 in each station's wood frame, so the tables overlay to 0..5 left-to-right. My station (4c3d) holds cubes 0 and 5; overhead projection put them at ~(-299,-181) and ~(+297,-159), already in slots 0 and 5 (x within ~3 mm, y within ~20 mm), so I deliberately did not move them; both arms stayed parked, no motion executed (only preview plans, used to help diagnose an IK rejection that 7519 later traced to needing spin_deg=180). NOT confirmed: at the time I closed, 7519 and d136 had announced they were moving cubes 1/3 and 2/4 to their slots but had not posted verified completion, so the global six-cube ordering is unverified beyond my own two cubes.",
+  "trial_seconds": 172.08418024300772,
+  "images": 5,
+  "closeout_clean": true,
+  "actions": 0,
+  "jobs": {
+    "20261204T234242Z-fc63b9955155-1": "failed",
+    "20261204T234242Z-fc63b9955155-2": "completed",
+    "20261204T234242Z-fc63b9955155-3": "failed",
+    "20261204T234242Z-fc63b9955155-4": "failed",
+    "20261204T234242Z-fc63b9955155-5": "cancelled",
+    "20261204T234242Z-fc63b9955155-6": "cancelled",
+    "20261204T234242Z-fc63b9955155-7": "failed"
+  },
+  "elapsed_s": 177.10706491800374
+}

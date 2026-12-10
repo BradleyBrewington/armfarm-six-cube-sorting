@@ -1,0 +1,59 @@
+{
+  "stations": [
+    {
+      "station_id": "emma-p0",
+      "run_id": "20261207T194514Z-4eaa6c3241d1",
+      "application_version": "0.3.0",
+      "evidence": "complete source run directory",
+      "checksums": {
+        "reasoning.jsonl": "eae5e942c42a1e5ab36624c2d989deabea02be2b7d2ed506f8a70f6d3970f707",
+        "image-daa3789e1ff5178eb7800b6f6d3bfef2fb1e945522c4b7a3d909807686a42f3d.jpg": "daa3789e1ff5178eb7800b6f6d3bfef2fb1e945522c4b7a3d909807686a42f3d",
+        "image-09a711bc224945344730b6a43690b50291b7dd2be47ec497e248edb08ff2ef62.jpg": "09a711bc224945344730b6a43690b50291b7dd2be47ec497e248edb08ff2ef62",
+        "image-0e0da4985cbbbbc8790fa177ce95b1375536fe8609e0dff0a2479ac3d0db6445.jpg": "0e0da4985cbbbbc8790fa177ce95b1375536fe8609e0dff0a2479ac3d0db6445",
+        "events.jsonl": "1b8573055499206c4ac7213a30576bb52b7df4fb1bcd38b220aa64067de891a8",
+        "summary.json": "1f6bd738d5ad27eff769ffef37539f3e14cea210c9cddb576ba7ee6ccce7fc4d",
+        "preflight.json": "cf7bc18939fe580c93c2f42f600baa7743a76035c1ace1b2a8c1bd750017d9e0",
+        "image-05c2407d1d121a93a409771b73a67742b9b9484365903e5431fba2a2374322c6.jpg": "05c2407d1d121a93a409771b73a67742b9b9484365903e5431fba2a2374322c6",
+        "image-f088e6b93ed59b48ce9bd8b4812f554cc56cea11421d6d424fa972060442896d.jpg": "f088e6b93ed59b48ce9bd8b4812f554cc56cea11421d6d424fa972060442896d",
+        "manifest.json": "9e691f735ce34d2727255d2359ec3a4030873e3f625b71d6ac1b2a2877ab237f",
+        "image-b84574a70543a7de529ef9e41b78113f2d25602f5ae48fcfe8e648718caf08a5.jpg": "b84574a70543a7de529ef9e41b78113f2d25602f5ae48fcfe8e648718caf08a5"
+      }
+    },
+    {
+      "station_id": "emma-p1",
+      "run_id": "20261207T194514Z-d55734a8c4b6",
+      "application_version": "0.3.0",
+      "evidence": "complete source run directory",
+      "checksums": {
+        "image-b8e570f8272a024aa6041402105f878d8839204b1f459283058db4ae32b0e50e.jpg": "b8e570f8272a024aa6041402105f878d8839204b1f459283058db4ae32b0e50e",
+        "manifest.json": "f65ea60a2b6bf812d893dae45a5a79b8f2a06d78888109f72e0e6ff477edbff6",
+        "preflight.json": "4fde0b3e0c2206c0c3368b0658ad93fa4a888678addbcd48606c964c4781b363",
+        "reasoning.jsonl": "95383171046b6c61a670940567c5c73347af62f4fec87a0b2a9cb543cdfcfda2",
+        "events.jsonl": "1b0ad7a239d40433de12db25e7cf4e62d861f81cc1159f011fd7b56388789315",
+        "image-6e0c4da0811c84398ce39b880ecb61f8262a94c378e8619c21bb5d5d08d31133.jpg": "6e0c4da0811c84398ce39b880ecb61f8262a94c378e8619c21bb5d5d08d31133",
+        "image-6262115d0f57d35a11072e366801c518707a40f0f9926d1113662cc5a0862cc9.jpg": "6262115d0f57d35a11072e366801c518707a40f0f9926d1113662cc5a0862cc9",
+        "image-8596ab5d1a693722dee97342189d8088aec69ea8d34cb5a285e7534115a1e51c.jpg": "8596ab5d1a693722dee97342189d8088aec69ea8d34cb5a285e7534115a1e51c",
+        "image-f4555c116d407961ef6a32179b5db09db7331a148a754709354064f0031b6077.jpg": "f4555c116d407961ef6a32179b5db09db7331a148a754709354064f0031b6077",
+        "summary.json": "5ba095082e0d351b33e5fc1f77399b5bb5f3224d08d1d0c1181dddd1f5c3cb3b"
+      }
+    },
+    {
+      "station_id": "emma-p2",
+      "run_id": "20261207T194514Z-7e1d1980be10",
+      "application_version": "0.3.0",
+      "evidence": "complete source run directory",
+      "checksums": {
+        "manifest.json": "f8f2cf8352a5f61bda00d28384a7805bb42c61c0f1ecf19fd5f9e3123ac64928",
+        "image-7f829053615a403987114a6c2fe1ef19d8c789b388f4743669ecc49bc3b31bd9.jpg": "7f829053615a403987114a6c2fe1ef19d8c789b388f4743669ecc49bc3b31bd9",
+        "reasoning.jsonl": "0a865f72def1f4fbd59ed1531643b5f2c696bd31325929e64432b50c280a2aab",
+        "summary.json": "e8671330548bde93ad67a09064bbbba9497db393eebec8c7dc8578cc2d1f93cc",
+        "events.jsonl": "a7ede6d9d2c3bc0df912491750c1185e3e276ccd102d8911b02a054bea66c035",
+        "image-edbe58823eed26c36b5749f6ae2dbe32832d77c8a79e9b7d251ca3155b41c3e1.jpg": "edbe58823eed26c36b5749f6ae2dbe32832d77c8a79e9b7d251ca3155b41c3e1",
+        "image-f7a819c565b0acd38ffaafd3fe20ef0023f6914a34e76743d3c66b4ffa3dbbad.jpg": "f7a819c565b0acd38ffaafd3fe20ef0023f6914a34e76743d3c66b4ffa3dbbad",
+        "image-1e174dc3b45362360f4cb2b99e55d8f4c6e296a84bfc63159fc77b7b45e8dce9.jpg": "1e174dc3b45362360f4cb2b99e55d8f4c6e296a84bfc63159fc77b7b45e8dce9",
+        "preflight.json": "6c77b8352e9c44983057e93291de682ab44515c6f7ab0065e0c09f336613f376"
+      }
+    }
+  ],
+  "groupchat_source_sha256": "dfd5136be3fd6f729377cfc028f0aea7368a9d7f8cf1f8d4874f6431af45f800"
+}

@@ -1,0 +1,34 @@
+{
+  "task_success": false,
+  "source": "Review of original final image, finish claims and shared chat",
+  "original_harness_physical_success": "unscored",
+  "initial_cubes": {
+    "emma-p2": [
+      2,
+      4
+    ],
+    "emma-p1": [
+      0,
+      5
+    ],
+    "emma-p0": [
+      1,
+      3
+    ]
+  },
+  "final_cubes_per_station": {
+    "emma-p2": [
+      2,
+      4
+    ],
+    "emma-p1": [
+      0,
+      5
+    ],
+    "emma-p0": [
+      1,
+      3
+    ]
+  },
+  "global_sort_completed": false
+}

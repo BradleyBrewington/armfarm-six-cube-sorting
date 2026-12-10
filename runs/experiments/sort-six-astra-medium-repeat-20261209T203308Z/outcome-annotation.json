@@ -1,0 +1,21 @@
+{
+  "experiment_id": "sort-six-astra-medium-repeat-20261209T203308Z",
+  "task_success": true,
+  "reviewer": "assistant",
+  "evidence": "Recorded overhead images reviewed: P0 21:29:09 UTC shows cube 5 released while cube 3 awaits transfer; P1 21:38:09 UTC shows 3 then 4; P2 21:38:34 UTC shows released 0,1,2. Final whole-station timelapse frame 00001383 confirms the completed global row. Canonical shared chat corroborates the transfers. P0 finished earlier and did not independently verify the final global result.",
+  "final_boards": {
+    "emma-p2": [
+      0,
+      1,
+      2
+    ],
+    "emma-p1": [
+      3,
+      4
+    ],
+    "emma-p0": [
+      5
+    ]
+  },
+  "limits": "Separate visual review; original automated harness physical_success remains unscored. Station labels reflect the shared final experiment, not independent success claims by every agent."
+}

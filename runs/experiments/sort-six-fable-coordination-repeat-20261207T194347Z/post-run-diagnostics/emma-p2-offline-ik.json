@@ -1,0 +1,169 @@
+{
+  "station": "emma-p2",
+  "runtime": "/home/rbalakit/armfarm/releases/emma-18-5fb769e1660f3342664e0458a67fe362eae4fb4d/metal-runtime",
+  "offline_only": true,
+  "results": [
+    {
+      "arm": "left",
+      "target": {
+        "position_mm": [
+          -308.0,
+          -187.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 0
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/armfarm/releases/consolidated-a78f42baf0144c85476d06a751edd87bf9d1ba0b/metal-runtime/kinematic-models/shared-fit-20261118-v1/sdk.urdf",
+        "-0.0018207064927138106",
+        "-0.17453292519943295",
+        "0.8823431184058014",
+        "9.58266575112532e-05",
+        "-0.0010540932326237851",
+        "-0.004120546272983887",
+        "0.28101895131248716",
+        "0.008586709064390907",
+        "0.2702290209510194",
+        "-3.141592653589793",
+        "1.5707963057214722",
+        "0.0"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.39340014799927303,
+      "stdout": "seed_Link6_pose_m_rad [-0.0855484782048, -7.03862598372e-05, 0.415099867007, -0.00501919991921, -0.710626854989, -0.000433157210515]\n",
+      "stderr": "REJECTED: No IK solution within solver timeout\n",
+      "solution_present": false,
+      "joint_solution_deg": null
+    },
+    {
+      "arm": "left",
+      "target": {
+        "position_mm": [
+          -308.0,
+          -187.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 180
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/armfarm/releases/consolidated-a78f42baf0144c85476d06a751edd87bf9d1ba0b/metal-runtime/kinematic-models/shared-fit-20261118-v1/sdk.urdf",
+        "-0.0018207064927138106",
+        "-0.17453292519943295",
+        "0.8823431184058014",
+        "9.58266575112532e-05",
+        "-0.0010540932326237851",
+        "-0.004120546272983887",
+        "0.28101895131248716",
+        "0.008586709064390907",
+        "0.2702290209510194",
+        "1.2246467991473532e-16",
+        "1.5707963057214722",
+        "0.0"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.4149817060006171,
+      "stdout": "seed_Link6_pose_m_rad [-0.0855484782048, -7.03862598372e-05, 0.415099867007, -0.00501919991921, -0.710626854989, -0.000433157210515]\nik_ms 251.681071 position_residual_m 0 angular_residual_rad 0\nsolution_joint_rad [0.0314370170381, -1.81654788962, 1.40736465934, -1.1643344356, 3.57243641539e-06, 0.0314332047902]\nverified_Link6_pose_m_rad [0.281018915191, 0.00858671633652, 0.270228994074, 1.93500141579, 1.57079622018, 1.93500155327]\njoint_change_deg [1.90552719453, -94.0805273588, 30.0815184491, -66.7169395648, 0.0605997789718, 2.03707988178]\nOFFLINE ONLY: endpoint kinematics checked; path/collisions/tool offset NOT checked.\n",
+      "stderr": "",
+      "solution_present": true,
+      "joint_solution_deg": [
+        1.8012083967639898,
+        -104.08052735862253,
+        80.63605521604886,
+        -66.71144910162676,
+        0.0002046855291806916,
+        1.8009899710488624
+      ]
+    },
+    {
+      "arm": "right",
+      "target": {
+        "position_mm": [
+          313.0,
+          -193.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 0
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/armfarm/releases/consolidated-a78f42baf0144c85476d06a751edd87bf9d1ba0b/metal-runtime/kinematic-models/shared-fit-20261118-v1/sdk.urdf",
+        "0.001437399862668798",
+        "-0.17453292519943295",
+        "0.8802349319405538",
+        "9.58266575112532e-05",
+        "-0.001437399862668798",
+        "0.00929518577859156",
+        "0.27501895131248716",
+        "-0.012413290935609111",
+        "0.2702290209510194",
+        "-3.141592653589793",
+        "1.5707963057214722",
+        "0.0"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.39590611799940234,
+      "stdout": "seed_Link6_pose_m_rad [-0.0849927806345, -0.000339304457938, 0.414694283647, 0.00807190782969, -0.708518264613, 0.00332724474377]\n",
+      "stderr": "REJECTED: No IK solution within solver timeout\n",
+      "solution_present": false,
+      "joint_solution_deg": null
+    },
+    {
+      "arm": "right",
+      "target": {
+        "position_mm": [
+          313.0,
+          -193.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 180
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/armfarm/releases/consolidated-a78f42baf0144c85476d06a751edd87bf9d1ba0b/metal-runtime/kinematic-models/shared-fit-20261118-v1/sdk.urdf",
+        "0.001437399862668798",
+        "-0.17453292519943295",
+        "0.8802349319405538",
+        "9.58266575112532e-05",
+        "-0.001437399862668798",
+        "0.00929518577859156",
+        "0.27501895131248716",
+        "-0.012413290935609111",
+        "0.2702290209510194",
+        "1.2246467991473532e-16",
+        "1.5707963057214722",
+        "0.0"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.3892809280005167,
+      "stdout": "seed_Link6_pose_m_rad [-0.0849927806345, -0.000339304457938, 0.414694283647, 0.00807190782969, -0.708518264613, 0.00332724474377]\nik_ms 251.787096 position_residual_m 1.36879228441e-13 angular_residual_rad 0\nsolution_joint_rad [-0.0441957038488, -1.79573419616, 1.38218410593, -1.15996751976, 3.67227482407e-06, -0.0441993773385]\nverified_Link6_pose_m_rad [0.275018951312, -0.0124132909356, 0.270229020951, -4.0242336579e-05, 1.57079630572, -4.02422781072e-05]\njoint_change_deg [-2.61458424875, -92.8879905676, 28.7595691996, -66.4667337178, 0.0825673514522, -3.06501269351]\nOFFLINE ONLY: endpoint kinematics checked; path/collisions/tool offset NOT checked.\n",
+      "stderr": "",
+      "solution_present": true,
+      "joint_solution_deg": [
+        -2.5322273031463287,
+        -102.88799056728548,
+        79.1933157798521,
+        -66.46124325450592,
+        0.0002104058486313579,
+        -2.5324377786022234
+      ]
+    }
+  ]
+}

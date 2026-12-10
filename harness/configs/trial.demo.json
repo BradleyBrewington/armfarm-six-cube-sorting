@@ -1,0 +1,6 @@
+{
+  "task_id": "software-demo",
+  "prompt": "Demonstrate submitting a job for each arm before waiting for completion.",
+  "model": "scripted/demo",
+  "required_cameras": ["overhead"]
+}

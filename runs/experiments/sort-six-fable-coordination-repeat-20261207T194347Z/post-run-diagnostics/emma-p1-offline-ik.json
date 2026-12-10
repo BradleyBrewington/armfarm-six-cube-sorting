@@ -1,0 +1,169 @@
+{
+  "station": "emma-p1",
+  "runtime": "/home/rbalakit/armfarm/releases/emma-18-522fb8f197007906f987084eb935e6729ffbdc18/metal-runtime",
+  "offline_only": true,
+  "results": [
+    {
+      "arm": "left",
+      "target": {
+        "position_mm": [
+          -299.0,
+          -179.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 0
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/metal-python-ros/metal_sdk/example/urdf/metal_with_gripper.urdf",
+        "0.000479133287556266",
+        "-0.17002907229640404",
+        "0.8782225721328174",
+        "0.005174639505607672",
+        "-0.004695506218051406",
+        "9.58266575112532e-05",
+        "0.3135866699720487",
+        "5.368330478889682e-05",
+        "0.25794923784046647",
+        "-0.05549775405156943",
+        "1.4894741522544148",
+        "3.0937046693060957"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.4517303279990301,
+      "stdout": "seed_Link6_pose_m_rad [-0.0786985329592, -0.000178331685165, 0.429435238548, -0.00383022012787, -0.697440941793, 0.00660206995279]\n",
+      "stderr": "REJECTED: No IK solution within solver timeout\n",
+      "solution_present": false,
+      "joint_solution_deg": null
+    },
+    {
+      "arm": "left",
+      "target": {
+        "position_mm": [
+          -299.0,
+          -179.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 180
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/metal-python-ros/metal_sdk/example/urdf/metal_with_gripper.urdf",
+        "0.000479133287556266",
+        "-0.17002907229640404",
+        "0.8782225721328174",
+        "0.005174639505607672",
+        "-0.004695506218051406",
+        "9.58266575112532e-05",
+        "0.3135866699720487",
+        "5.368330478889682e-05",
+        "0.25794923784046647",
+        "3.086094899538224",
+        "1.4894741522544215",
+        "3.0937046693060957"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.44676214399987657,
+      "stdout": "seed_Link6_pose_m_rad [-0.0786985329592, -0.000178331685165, 0.429435238548, -0.00383022012787, -0.697440941793, 0.00660206995279]\nik_ms 252.047951 position_residual_m 1.30263920733e-12 angular_residual_rad 0\nsolution_joint_rad [0.000674265864168, -1.90034140414, 1.50380644977, -1.2395701117, -0.00393963522951, -0.00709911823406]\nverified_Link6_pose_m_rad [0.313586669972, 5.36833048944e-05, 0.257949237839, 3.08609489982, 1.48947415032, 3.09370466959]\njoint_change_deg [0.0111802730854, -99.1395938543, 35.8433159201, -71.3186208151, 0.0433082174997, -0.412239976116]\nOFFLINE ONLY: endpoint kinematics checked; path/collisions/tool offset NOT checked.\n",
+      "stderr": "",
+      "solution_present": true,
+      "joint_solution_deg": [
+        0.03863258828656765,
+        -108.8815420911867,
+        86.16176277637304,
+        -71.02213581097003,
+        -0.22572447147197644,
+        -0.4067495130760041
+      ]
+    },
+    {
+      "arm": "right",
+      "target": {
+        "position_mm": [
+          300.0,
+          -154.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 0
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/armfarm/releases/consolidated-a78f42baf0144c85476d06a751edd87bf9d1ba0b/metal-runtime/kinematic-models/shared-fit-20261118-v1/sdk.urdf",
+        "0.0006707866025787723",
+        "-0.17453292519943295",
+        "0.8821514650907788",
+        "-9.58266575112532e-05",
+        "-0.005078812848096419",
+        "0.006995345998321483",
+        "0.3130112519040863",
+        "0.0005867090643909001",
+        "0.2702290209510194",
+        "-3.141592653589793",
+        "1.5707963057214722",
+        "0.0"
+      ],
+      "exit_code": 2,
+      "elapsed_s": 0.432351983999979,
+      "stdout": "seed_Link6_pose_m_rad [-0.0854837304539, -0.000188905516188, 0.415048817644, 0.00263636978627, -0.710232969878, 0.0073660741714]\n",
+      "stderr": "REJECTED: No IK solution within solver timeout\n",
+      "solution_present": false,
+      "joint_solution_deg": null
+    },
+    {
+      "arm": "right",
+      "target": {
+        "position_mm": [
+          300.0,
+          -154.0,
+          120.0
+        ],
+        "frame": "wood",
+        "orientation": {
+          "mode": "downward",
+          "spin_deg": 180
+        }
+      },
+      "command": [
+        "/home/rbalakit/preview-metal-xyz",
+        "/home/rbalakit/armfarm/releases/consolidated-a78f42baf0144c85476d06a751edd87bf9d1ba0b/metal-runtime/kinematic-models/shared-fit-20261118-v1/sdk.urdf",
+        "0.0006707866025787723",
+        "-0.17453292519943295",
+        "0.8821514650907788",
+        "-9.58266575112532e-05",
+        "-0.005078812848096419",
+        "0.006995345998321483",
+        "0.3130112519040863",
+        "0.0005867090643909001",
+        "0.2702290209510194",
+        "1.2246467991473532e-16",
+        "1.5707963057214722",
+        "0.0"
+      ],
+      "exit_code": 0,
+      "elapsed_s": 0.42182794099971943,
+      "stdout": "seed_Link6_pose_m_rad [-0.0854837304539, -0.000188905516188, 0.415048817644, 0.00263636978627, -0.710232969878, 0.0073660741714]\nik_ms 252.299929 position_residual_m 0 angular_residual_rad 0\nsolution_joint_rad [0.00267460011399, -1.93118512299, 1.5555355023, -1.19786799234, 3.67326184854e-06, 0.00267092662557]\nverified_Link6_pose_m_rad [0.313011191476, 0.000586710774253, 0.270229022657, -0.000473932212784, 1.57079630877, -0.000473932075792]\njoint_change_deg [0.114810057135, -100.648757006, 38.5820633236, -68.6272899118, 0.291205003534, -0.247770978903]\nOFFLINE ONLY: endpoint kinematics checked; path/collisions/tool offset NOT checked.\n",
+      "stderr": "",
+      "solution_present": true,
+      "joint_solution_deg": [
+        0.15324329841683587,
+        -110.6487570057798,
+        89.12561916455256,
+        -68.63278037489123,
+        0.00021046240096776503,
+        0.1530328230342797
+      ]
+    }
+  ]
+}
